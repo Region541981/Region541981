@@ -1,36 +1,36 @@
-<div align="center">
-  <img src="./banner.svg" alt="Region54 Banner" width="100%" />
-</div>
+```yaml
+# ┌──────────────────────────────────────────────────────────┐
+# │  Region54  •  Developer & Toolmaker                      │
+# └──────────────────────────────────────────────────────────┘
+name: "Region54"
+location: "Novosibirsk"
+focus:
+  - "Веб-инструменты и автоматизация"
+  - "UI-темы, палитры и плагины"
+  - "Интеграции и кастомные решения"
+stack: ["JavaScript", "PHP", "HTML/CSS", "Node.js", "Docker", "Git"]
+status: "Open to interesting projects"
+```
 
-<br/>
-
-### ⚡ Стек технологий
-
-<p align="center">
-  <img src="https://githubusercontent.com" width="40" height="40" alt="JS" />&nbsp;&nbsp;
-  <img src="https://githubusercontent.com" width="40" height="40" alt="PHP" />&nbsp;&nbsp;
-  <img src="https://githubusercontent.com" width="40" height="40" alt="HTML5" />&nbsp;&nbsp;
-  <img src="https://githubusercontent.com" width="40" height="40" alt="CSS3" />&nbsp;&nbsp;
-  <img src="https://githubusercontent.com" width="40" height="40" alt="NodeJS" />&nbsp;&nbsp;
-  <img src="https://githubusercontent.com" width="40" height="40" alt="Docker" />&nbsp;&nbsp;
-  <img src="https://githubusercontent.com" width="40" height="40" alt="Git" />
-</p>
-
-<br/>
+---
 
 ### 🚀 Избранные проекты
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎨 <a href="https://github.com">dsh-palette-studio</a></h3>
-      <p>Студия тем и готовых палитр с живым предпросмотром UI-токенов и кастомным логотипом.</p>
-      <code>JavaScript</code> • <code>UI Themes</code> • <code>npm</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📊 <a href="https://github.com">online-smeta</a></h3>
-      <p>Веб-инструмент для быстрого расчёта, сравнения и формирования строительных смет.</p>
-      <code>PHP</code> • <code>Web App</code> • <code>Automation</code>
-    </td>
-  </tr>
-</table>
+| Проект | Описание | Стек |
+| :--- | :--- | :--- |
+| 🎨 **[dsh-palette-studio](https://github.com)** | Студия тем и готовых палитр с живым предпросмотром UI-токенов и кастомным логотипом | `JavaScript` `UI` `npm` |
+| 📊 **[online-smeta](https://github.com)** | Веб-инструмент для расчёта, сравнения и формирования строительных смет | `PHP` `Web` `Automation` |
+
+---
+
+### ⚡ Направления и инструменты
+
+> **Frontend & UI:** `JavaScript (ES6+)` • `HTML5` • `CSS3` • `UI Tokens & Themes`
+>
+> **Backend & DevOps:** `PHP` • `Node.js` • `Docker` • `Git` • `REST API`
+
+---
+
+```diff
++ Подписывайтесь или заглядывайте в репозитории — буду рад звёздам ⭐ и фидбеку!
+```
