@@ -1,38 +1,45 @@
 <div align="center">
+  <img src="https://vercel.app" width="100%" />
 
-# Привет, я Region54 👋
-
-**Создаю полезные веб-инструменты, плагины, темы и автоматизацию**
-
-[![Telegram](https://shields.io)](https://t.me)
-
+  <a href="https://git.io">
+    <img src="https://demolab.com" alt="Typing SVG" />
+  </a>
 </div>
 
 ---
 
-### 🛠️ Стек технологий и инструменты
-
-<p align="left">
-  <img src="https://shields.io" alt="JavaScript" />
-  <img src="https://shields.io" alt="PHP" />
-  <img src="https://shields.io" alt="HTML5" />
-  <img src="https://shields.io" alt="CSS3" />
-  <img src="https://shields.io" alt="Docker" />
-  <img src="https://shields.io" alt="Git" />
-</p>
-
----
-
-### 🚀 Избранные проекты
-
-* 🎨 **[dsh-palette-studio](https://github.com)** — студия тем и готовых палитр с живым предпросмотром UI-токенов и кастомным логотипом.
-* 📊 **[online-smeta](https://github.com)** — веб-инструмент для расчёта и формирования онлайн-смет.
-
----
-
-### 📈 Статистика GitHub
+### ⚡ Стек технологий
 
 <div align="center">
-  <img height="165em" src="https://vercel.app" />
-  <img height="165em" src="https://vercel.app" />
+  <img src="https://skillicons.dev" />
 </div>
+
+---
+
+### 🔥 Главные проекты
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3 align="center">🎨 dsh-palette-studio</h3>
+      <p align="center">Студия тем и готовых палитр с живым предпросмотром UI-токенов и кастомным логотипом.</p>
+      <p align="center"><a href="https://github.com"><b>Открыть репозиторий →</b></a></p>
+    </td>
+    <td width="50%">
+      <h3 align="center">📊 online-smeta</h3>
+      <p align="center">Веб-инструмент для быстрого расчёта, сравнения и формирования строительных смет.</p>
+      <p align="center"><a href="https://github.com"><b>Открыть репозиторий →</b></a></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📊 Активность и контрибьюции
+
+<div align="center">
+  <img src="https://herokuapp.com" />
+</div>
+
+<img src="https://vercel.app" width="100%" />
+
