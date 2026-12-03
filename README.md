@@ -1,16 +1,38 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Region541981/Region541981** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Привет, я Region54 👋
 
-Here are some ideas to get you started:
+**Создаю полезные веб-инструменты, плагины, темы и автоматизацию**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Telegram](https://shields.io)](https://t.me)
+
+</div>
+
+---
+
+### 🛠️ Стек технологий и инструменты
+
+<p align="left">
+  <img src="https://shields.io" alt="JavaScript" />
+  <img src="https://shields.io" alt="PHP" />
+  <img src="https://shields.io" alt="HTML5" />
+  <img src="https://shields.io" alt="CSS3" />
+  <img src="https://shields.io" alt="Docker" />
+  <img src="https://shields.io" alt="Git" />
+</p>
+
+---
+
+### 🚀 Избранные проекты
+
+* 🎨 **[dsh-palette-studio](https://github.com)** — студия тем и готовых палитр с живым предпросмотром UI-токенов и кастомным логотипом.
+* 📊 **[online-smeta](https://github.com)** — веб-инструмент для расчёта и формирования онлайн-смет.
+
+---
+
+### 📈 Статистика GitHub
+
+<div align="center">
+  <img height="165em" src="https://vercel.app" />
+  <img height="165em" src="https://vercel.app" />
+</div>
