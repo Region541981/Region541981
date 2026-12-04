@@ -204,7 +204,7 @@ function statTile({ x, y, w, h, label, value, icon, accent }) {
   return [
     `<g>`,
     `  <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="#18181b" stroke="#303036" stroke-width="1.2"/>`,
-    `  <path d="M ${x + 12} ${y + 1.5} H ${x + w - 12}" stroke="${accent}" stroke-width="3" stroke-linecap="round"/>`,
+    `  <path d="M ${x + 1.5} ${y + 24} V ${y + 12} Q ${x + 1.5} ${y + 1.5} ${x + 12} ${y + 1.5} H ${x + w - 12} Q ${x + w - 1.5} ${y + 1.5} ${x + w - 1.5} ${y + 12} V ${y + 24}" stroke="${accent}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>`,
     `  <text x="${x + 18}" y="${y + 25}" fill="#71717a" font-family="${FONT}" font-size="10" font-weight="600" letter-spacing="1.4">${esc(label)}</text>`,
     `  <text x="${x + 18}" y="${y + 62}" fill="#fafafa" font-family="${FONT}" font-size="27" font-weight="700" letter-spacing="-0.5">${esc(value)}</text>`,
     `  <g transform="translate(${x + w - 36} ${y + 18})" fill="none" stroke="${accent}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">${icon}</g>`,
@@ -324,7 +324,7 @@ async function main() {
   <rect x="0.75" y="0.75" width="${W - 1.5}" height="${H - 1.5}" rx="15.25" fill="url(#cardBg)"/>
   <rect x="0.75" y="0.75" width="${W - 1.5}" height="${H - 1.5}" rx="15.25" fill="url(#glow)"/>
   <rect x="0.75" y="0.75" width="${W - 1.5}" height="${H - 1.5}" rx="15.25" stroke="#27272a" stroke-width="1.5"/>
-  <path d="M16 1.5H${W - 16}" stroke="#C15F3C" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M1.5 34V16Q1.5 1.5 16 1.5H${W - 16}Q${W - 1.5} 1.5 ${W - 1.5} 16V34" stroke="#C15F3C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 
   <g>
     <circle cx="${PAD + 4}" cy="33" r="4" fill="#C15F3C">
