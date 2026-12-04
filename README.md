@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./assets/profile-banner.png" alt="Region54 — Digital Tools & Automation" width="100%" />
+
 # REGION54
 
 **DIGITAL TOOLS · AUTOMATION**
