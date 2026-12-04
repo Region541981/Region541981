@@ -317,20 +317,22 @@ async function main() {
       <stop offset="55%" stop-color="#0f0f11"/>
       <stop offset="100%" stop-color="#141417"/>
     </linearGradient>
-    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 40) rotate(135) scale(420 260)">
-      <stop offset="0%" stop-color="#C15F3C" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#5A281B" stop-opacity="0"/>
+    <radialGradient id="outerGlow" cx="12%" cy="0%" r="55%" fx="12%" fy="0%">
+      <stop offset="0%" stop-color="#ea580c" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#ea580c" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#141417" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="frameStroke" x1="0" y1="0" x2="0" y2="48" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#C15F3C"/>
-      <stop offset="28%" stop-color="#A34F34"/>
-      <stop offset="100%" stop-color="#27272a"/>
+    <linearGradient id="frameStroke" x1="0%" y1="0%" x2="55%" y2="35%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.95"/>
+      <stop offset="30%" stop-color="#ea580c" stop-opacity="0.45"/>
+      <stop offset="62%" stop-color="#303036" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#303036" stop-opacity="1"/>
     </linearGradient>
     <clipPath id="barClip"><rect x="${barX}" y="${barY}" width="${barW}" height="${barH}" rx="${barH / 2}"/></clipPath>
   </defs>
 
   <rect x="0.75" y="0.75" width="${W - 1.5}" height="${H - 1.5}" rx="15.25" fill="url(#cardBg)"/>
-  <rect x="0.75" y="0.75" width="${W - 1.5}" height="${H - 1.5}" rx="15.25" fill="url(#glow)"/>
+  <rect x="0.75" y="0.75" width="${W - 1.5}" height="${H - 1.5}" rx="15.25" fill="url(#outerGlow)"/>
   <rect x="0.75" y="0.75" width="${W - 1.5}" height="${H - 1.5}" rx="15.25" stroke="url(#frameStroke)" stroke-width="1.5"/>
 
 
