@@ -41,24 +41,15 @@
 </td>
     <td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/02-WEB%20PROJECT-35C8FF?style=for-the-badge&labelColor=071321" />
+<img src="./assets/projects/TouchPortal-Web/screenshots/overview.png" width="100%" alt="TouchPortal-Web preview" />
 
 ### ◼ TouchPortal-Web
 
-**Веб-направление**
+Веб-пульт для управления компьютером с iPad, планшета или телефона. Настраиваемые кнопки запускают приложения, команды и горячие клавиши. Работает даже на старых устройствах, включая iPad 2 с iOS 9.3.5+.
 
-Веб-пульт для управления компьютером с iPad, планшета или телефона. Настраиваемые кнопки запускают приложения, команды и горячие клавиши, помогая автоматизировать повседневные задачи. Поддерживает старые устройства, включая iPad 2 с iOS 9.3.5+.
+<img src="https://img.shields.io/badge/PRIVATE-REGION54-35C8FF?style=flat-square&labelColor=071321" />
 
-<p align="center"><img src="./assets/projects/TouchPortal-Web/screenshots/overview.png" width="560" alt="TouchPortal-Web — главный экран" /></p>
-
-<table>
-  <tr>
-    <td width="50%" align="center"><img src="./assets/projects/TouchPortal-Web/screenshots/settings-general.png" width="280" alt="TouchPortal-Web — общие настройки" /></td>
-    <td width="50%" align="center"><img src="./assets/projects/TouchPortal-Web/screenshots/settings-advanced.png" width="280" alt="TouchPortal-Web — расширенные настройки" /></td>
-  </tr>
-</table>
-
-<sub>PRIVATE · REGION54</sub>
+<sub>Скриншоты: [общие настройки](./assets/projects/TouchPortal-Web/screenshots/settings-general.png) · [расширенные настройки](./assets/projects/TouchPortal-Web/screenshots/settings-advanced.png)</sub>
 
 </td>
   </tr>
