@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./assets/profile-banner.png" alt="Region54 — profile banner" width="100%" />
+
 <img src="./assets/profile-banner.png" alt="Region54 — Digital Tools & Automation" width="100%" />
 
 # REGION54
