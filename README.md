@@ -6,6 +6,10 @@
 
 <br />
 
+<img src="./logo.svg" alt="R54 logo" width="92" />
+
+<br />
+
 <img alt="Открыт к коллаборациям" src="https://img.shields.io/badge/open%20to%20collaboration-3d8fc4?style=flat-square&labelColor=003153" />
 <img alt="Новосибирск" src="https://img.shields.io/badge/Novosibirsk-Russia-18181b?style=flat-square&labelColor=09090b" />
 <img alt="Автообновление статистики" src="https://img.shields.io/badge/stats-auto--updated-18181b?style=flat-square&labelColor=09090b&logo=githubactions&logoColor=3d8fc4" />
