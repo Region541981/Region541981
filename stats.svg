@@ -1,35 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg width="860" height="300" viewBox="0 0 860 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="statsTitle statsDesc">
+<svg width="860" height="340" viewBox="0 0 860 340" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="statsTitle statsDesc">
   <title id="statsTitle">GitHub statistics for Region541981</title>
-  <desc id="statsDesc">8 repositories (public and private), 54 commits in the last year, 8 stars. Top languages: JavaScript 56%, Python 19%, HTML 15%, CSS 5.1%.</desc>
+  <desc id="statsDesc">8 repositories (public and private), 56 commits in the last year, 8 stars. Top languages: JavaScript 56%, Python 19%, HTML 15%, CSS 5.1%, PHP 3.5%, TypeScript 1.1%, Batchfile 0.1%, Mako 0.0%, Dockerfile 0.0%.</desc>
   <defs>
-    <linearGradient id="cardBg" x1="0" y1="0" x2="860" y2="300" gradientUnits="userSpaceOnUse">
+    <linearGradient id="cardBg" x1="0" y1="0" x2="860" y2="340" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#09090b"/>
       <stop offset="55%" stop-color="#0f0f11"/>
       <stop offset="100%" stop-color="#141417"/>
     </linearGradient>
     <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 40) rotate(135) scale(420 260)">
-      <stop offset="0%" stop-color="#2a6f97" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#003153" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#C15F3C" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#5A281B" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#5aa9d6" stop-opacity="0.9"/>
-      <stop offset="50%" stop-color="#2a6f97" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#003153" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#C15F3C" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#8F432D" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#5A281B" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="barClip"><rect x="32" y="240" width="796" height="12" rx="6"/></clipPath>
   </defs>
 
-  <rect x="0.75" y="0.75" width="858.5" height="298.5" rx="15.25" fill="url(#cardBg)"/>
-  <rect x="0.75" y="0.75" width="858.5" height="298.5" rx="15.25" fill="url(#glow)"/>
-  <rect x="0.75" y="0.75" width="858.5" height="298.5" rx="15.25" stroke="#27272a" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="858.5" height="338.5" rx="15.25" fill="url(#cardBg)"/>
+  <rect x="0.75" y="0.75" width="858.5" height="338.5" rx="15.25" fill="url(#glow)"/>
+  <rect x="0.75" y="0.75" width="858.5" height="338.5" rx="15.25" stroke="#27272a" stroke-width="1.5"/>
   <path d="M17 1.5H843" stroke="url(#accent)" stroke-width="1.5"/>
 
   <g>
-    <circle cx="36" cy="33" r="4" fill="#5aa9d6">
+    <circle cx="36" cy="33" r="4" fill="#C15F3C">
       <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
     </circle>
-    <text x="48" y="37" fill="#5aa9d6" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" letter-spacing="2">GITHUB STATS</text>
+    <text x="48" y="37" fill="#C15F3C" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" letter-spacing="2">GITHUB STATS</text>
     <text x="32" y="72" fill="#fafafa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Roboto, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.6">Region54</text>
     <text x="32" y="92" fill="#71717a" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Roboto, sans-serif" font-size="12.5">@Region541981 · Developer &amp; toolmaker</text>
 
@@ -42,38 +42,38 @@
 
   <g>
   <rect x="32" y="112" width="187" height="78" rx="12" fill="#18181b" stroke="#27272a"/>
-  <rect x="32" y="112" width="3" height="78" rx="1.5" fill="#2a6f97" opacity="0.85"/>
+  <rect x="32" y="112" width="3" height="78" rx="1.5" fill="#C15F3C" opacity="0.85"/>
   <text x="50" y="137" fill="#71717a" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Roboto, sans-serif" font-size="10" font-weight="600" letter-spacing="1.4">REPOSITORIES</text>
   <text x="50" y="174" fill="#fafafa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Roboto, sans-serif" font-size="27" font-weight="700" letter-spacing="-0.5">8</text>
-  <g transform="translate(183 130)" fill="none" stroke="#2a6f97" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></g>
+  <g transform="translate(183 130)" fill="none" stroke="#C15F3C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></g>
 </g>
   <g>
   <rect x="235" y="112" width="187" height="78" rx="12" fill="#18181b" stroke="#27272a"/>
-  <rect x="235" y="112" width="3" height="78" rx="1.5" fill="#38bdf8" opacity="0.85"/>
+  <rect x="235" y="112" width="3" height="78" rx="1.5" fill="#C15F3C" opacity="0.85"/>
   <text x="253" y="137" fill="#71717a" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Roboto, sans-serif" font-size="10" font-weight="600" letter-spacing="1.4">COMMITS (1Y)</text>
-  <text x="253" y="174" fill="#fafafa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Roboto, sans-serif" font-size="27" font-weight="700" letter-spacing="-0.5">54</text>
-  <g transform="translate(386 130)" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"><circle cx="12" cy="12" r="4"/><path d="M1.5 12H8M16 12h6.5"/></g>
+  <text x="253" y="174" fill="#fafafa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Roboto, sans-serif" font-size="27" font-weight="700" letter-spacing="-0.5">56</text>
+  <g transform="translate(386 130)" fill="none" stroke="#C15F3C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"><circle cx="12" cy="12" r="4"/><path d="M1.5 12H8M16 12h6.5"/></g>
 </g>
   <g>
   <rect x="438" y="112" width="187" height="78" rx="12" fill="#18181b" stroke="#27272a"/>
-  <rect x="438" y="112" width="3" height="78" rx="1.5" fill="#fbbf24" opacity="0.85"/>
+  <rect x="438" y="112" width="3" height="78" rx="1.5" fill="#C15F3C" opacity="0.85"/>
   <text x="456" y="137" fill="#71717a" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Roboto, sans-serif" font-size="10" font-weight="600" letter-spacing="1.4">TOTAL STARS</text>
   <text x="456" y="174" fill="#fafafa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Roboto, sans-serif" font-size="27" font-weight="700" letter-spacing="-0.5">8</text>
-  <g transform="translate(589 130)" fill="none" stroke="#fbbf24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></g>
+  <g transform="translate(589 130)" fill="none" stroke="#C15F3C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></g>
 </g>
   <g>
   <rect x="641" y="112" width="187" height="78" rx="12" fill="#18181b" stroke="#27272a"/>
-  <rect x="641" y="112" width="3" height="78" rx="1.5" fill="#a78bfa" opacity="0.85"/>
+  <rect x="641" y="112" width="3" height="78" rx="1.5" fill="#C15F3C" opacity="0.85"/>
   <text x="659" y="137" fill="#71717a" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Roboto, sans-serif" font-size="10" font-weight="600" letter-spacing="1.4">LANGUAGES</text>
   <text x="659" y="174" fill="#fafafa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Roboto, sans-serif" font-size="27" font-weight="700" letter-spacing="-0.5">9</text>
-  <g transform="translate(792 130)" fill="none" stroke="#a78bfa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></g>
+  <g transform="translate(792 130)" fill="none" stroke="#C15F3C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></g>
 </g>
 
   <text x="32" y="222" fill="#71717a" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" letter-spacing="1.5">LANGUAGE DISTRIBUTION</text>
   <text x="828" y="222" text-anchor="end" fill="#3f3f46" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1">public + private</text>
 
   <rect x="32" y="240" width="796" height="12" rx="6" fill="#27272a"/>
-  <g clip-path="url(#barClip)"><rect x="32.00" y="240" width="438.92" height="12" fill="#f1e05a"/><rect x="472.92" y="240" width="151.95" height="12" fill="#4b8bbe"/><rect x="626.87" y="240" width="121.77" height="12" fill="#fb923c"/><rect x="750.65" y="240" width="77.35" height="12" fill="#c084fc"/></g>
+  <g clip-path="url(#barClip)"><rect x="32.00" y="240" width="433.37" height="12" fill="#f1e05a"/><rect x="467.37" y="240" width="150.02" height="12" fill="#4b8bbe"/><rect x="619.39" y="240" width="120.23" height="12" fill="#fb923c"/><rect x="741.63" y="240" width="39.95" height="12" fill="#c084fc"/><rect x="783.58" y="240" width="26.93" height="12" fill="#8892bf"/><rect x="812.50" y="240" width="8.74" height="12" fill="#60a5fa"/><rect x="823.25" y="240" width="1.00" height="12" fill="#C1F12E"/><rect x="826.25" y="240" width="1.00" height="12" fill="#7e858d"/><rect x="829.25" y="240" width="-1.25" height="12" fill="#38bdf8"/></g>
 
-  <circle cx="36.0" cy="271" r="4" fill="#f1e05a"/><text x="46.0" y="275" fill="#d4d4d8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Roboto, sans-serif" font-size="12" font-weight="500">JavaScript<tspan dx="7" fill="#71717a" font-weight="400">56%</tspan></text><circle cx="235.0" cy="271" r="4" fill="#4b8bbe"/><text x="245.0" y="275" fill="#d4d4d8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Roboto, sans-serif" font-size="12" font-weight="500">Python<tspan dx="7" fill="#71717a" font-weight="400">19%</tspan></text><circle cx="434.0" cy="271" r="4" fill="#fb923c"/><text x="444.0" y="275" fill="#d4d4d8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Roboto, sans-serif" font-size="12" font-weight="500">HTML<tspan dx="7" fill="#71717a" font-weight="400">15%</tspan></text><circle cx="633.0" cy="271" r="4" fill="#c084fc"/><text x="643.0" y="275" fill="#d4d4d8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Roboto, sans-serif" font-size="12" font-weight="500">CSS<tspan dx="7" fill="#71717a" font-weight="400">5.1%</tspan></text>
+  <circle cx="36.0" cy="269" r="4" fill="#f1e05a"/><text x="46.0" y="273" fill="#d4d4d8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Roboto, sans-serif" font-size="12" font-weight="500">JavaScript<tspan dx="7" fill="#71717a" font-weight="400">56%</tspan></text><circle cx="301.3" cy="269" r="4" fill="#4b8bbe"/><text x="311.3" y="273" fill="#d4d4d8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Roboto, sans-serif" font-size="12" font-weight="500">Python<tspan dx="7" fill="#71717a" font-weight="400">19%</tspan></text><circle cx="566.7" cy="269" r="4" fill="#fb923c"/><text x="576.7" y="273" fill="#d4d4d8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Roboto, sans-serif" font-size="12" font-weight="500">HTML<tspan dx="7" fill="#71717a" font-weight="400">15%</tspan></text><circle cx="36.0" cy="291" r="4" fill="#c084fc"/><text x="46.0" y="295" fill="#d4d4d8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Roboto, sans-serif" font-size="12" font-weight="500">CSS<tspan dx="7" fill="#71717a" font-weight="400">5.1%</tspan></text><circle cx="301.3" cy="291" r="4" fill="#8892bf"/><text x="311.3" y="295" fill="#d4d4d8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Roboto, sans-serif" font-size="12" font-weight="500">PHP<tspan dx="7" fill="#71717a" font-weight="400">3.5%</tspan></text><circle cx="566.7" cy="291" r="4" fill="#60a5fa"/><text x="576.7" y="295" fill="#d4d4d8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Roboto, sans-serif" font-size="12" font-weight="500">TypeScript<tspan dx="7" fill="#71717a" font-weight="400">1.1%</tspan></text><circle cx="36.0" cy="313" r="4" fill="#C1F12E"/><text x="46.0" y="317" fill="#d4d4d8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Roboto, sans-serif" font-size="12" font-weight="500">Batchfile<tspan dx="7" fill="#71717a" font-weight="400">0.1%</tspan></text><circle cx="301.3" cy="313" r="4" fill="#7e858d"/><text x="311.3" y="317" fill="#d4d4d8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Roboto, sans-serif" font-size="12" font-weight="500">Mako<tspan dx="7" fill="#71717a" font-weight="400">0.0%</tspan></text><circle cx="566.7" cy="313" r="4" fill="#38bdf8"/><text x="576.7" y="317" fill="#d4d4d8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Roboto, sans-serif" font-size="12" font-weight="500">Dockerfile<tspan dx="7" fill="#71717a" font-weight="400">0.0%</tspan></text>
 </svg>
