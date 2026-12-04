@@ -204,7 +204,7 @@ function statTile({ x, y, w, h, label, value, icon, accent }) {
   return [
     `<g>`,
     `  <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="#18181b" stroke="#27272a"/>`,
-    `  <rect x="${x}" y="${y}" width="3" height="${h}" rx="1.5" fill="${accent}" opacity="0.85"/>`,
+    `  <path d="M ${x + 1.5} ${y + 14} V ${y + h - 14}" stroke="${accent}" stroke-width="3" stroke-linecap="round"/>`,
     `  <text x="${x + 18}" y="${y + 25}" fill="#71717a" font-family="${FONT}" font-size="10" font-weight="600" letter-spacing="1.4">${esc(label)}</text>`,
     `  <text x="${x + 18}" y="${y + 62}" fill="#fafafa" font-family="${FONT}" font-size="27" font-weight="700" letter-spacing="-0.5">${esc(value)}</text>`,
     `  <g transform="translate(${x + w - 36} ${y + 18})" fill="none" stroke="${accent}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">${icon}</g>`,
@@ -341,10 +341,10 @@ async function main() {
 
   <line x1="${PAD}" y1="104" x2="${W - PAD}" y2="104" stroke="#27272a" stroke-width="1"/>
 
-  ${statTile({ x: PAD, y: tileY, w: tileW, h: tileH, label: "REPOSITORIES", value: repositoryCount, icon: icons.repos, accent: "#C15F3C" })}
-  ${statTile({ x: PAD + tileW + tileGap, y: tileY, w: tileW, h: tileH, label: "COMMITS (1Y)", value: commitCount, icon: icons.commits, accent: "#C15F3C" })}
-  ${statTile({ x: PAD + (tileW + tileGap) * 2, y: tileY, w: tileW, h: tileH, label: "TOTAL STARS", value: stars, icon: icons.star, accent: "#C15F3C" })}
-  ${statTile({ x: PAD + (tileW + tileGap) * 3, y: tileY, w: tileW, h: tileH, label: "LANGUAGES", value: languageCount, icon: icons.languages, accent: "#C15F3C" })}
+  ${statTile({ x: PAD, y: tileY, w: tileW, h: tileH, label: "REPOSITORIES", value: repositoryCount, icon: icons.repos, accent: "#2a6f97" })}
+  ${statTile({ x: PAD + tileW + tileGap, y: tileY, w: tileW, h: tileH, label: "COMMITS (1Y)", value: commitCount, icon: icons.commits, accent: "#38bdf8" })}
+  ${statTile({ x: PAD + (tileW + tileGap) * 2, y: tileY, w: tileW, h: tileH, label: "TOTAL STARS", value: stars, icon: icons.star, accent: "#fbbf24" })}
+  ${statTile({ x: PAD + (tileW + tileGap) * 3, y: tileY, w: tileW, h: tileH, label: "LANGUAGES", value: languageCount, icon: icons.languages, accent: "#a78bfa" })}
 
   <text x="${PAD}" y="222" fill="#71717a" font-family="${MONO}" font-size="10" font-weight="600" letter-spacing="1.5">LANGUAGE DISTRIBUTION</text>
   <text x="${W - PAD}" y="222" text-anchor="end" fill="#3f3f46" font-family="${MONO}" font-size="10" letter-spacing="1">public + private</text>
