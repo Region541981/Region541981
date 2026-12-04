@@ -203,8 +203,8 @@ function formatPercent(share) {
 function statTile({ x, y, w, h, label, value, icon, accent }) {
   return [
     `<g>`,
-    `  <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="#18181b" stroke="#27272a"/>`,
-    `  <path d="M ${x + 1.5} ${y + 14} V ${y + h - 14}" stroke="${accent}" stroke-width="3" stroke-linecap="round"/>`,
+    `  <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="#18181b" stroke="${accent}" stroke-opacity="0.62" stroke-width="1.5"/>`,
+    `  <rect x="${x + 1}" y="${y + 1}" width="${w - 2}" height="${h - 2}" rx="11" fill="none" stroke="#27272a" stroke-opacity="0.55" stroke-width="0.7"/>`,
     `  <text x="${x + 18}" y="${y + 25}" fill="#71717a" font-family="${FONT}" font-size="10" font-weight="600" letter-spacing="1.4">${esc(label)}</text>`,
     `  <text x="${x + 18}" y="${y + 62}" fill="#fafafa" font-family="${FONT}" font-size="27" font-weight="700" letter-spacing="-0.5">${esc(value)}</text>`,
     `  <g transform="translate(${x + w - 36} ${y + 18})" fill="none" stroke="${accent}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">${icon}</g>`,
