@@ -20,6 +20,18 @@
 
 ---
 
+### 📊 GitHub activity
+
+<div align="center">
+
+[![Update GitHub Stats](https://github.com/Region541981/Region541981/actions/workflows/stats.yml/badge.svg)](https://github.com/Region541981/Region541981/actions/workflows/stats.yml)
+
+<img src="./stats.svg" alt="GitHub statistics" width="860" />
+
+</div>
+
+---
+
 ### ◈ Основные проекты REGION54
 
 <sub>Флагманские направления разработки. Исходный код и внутренние материалы этих проектов не являются публичными.</sub>
@@ -137,18 +149,6 @@
 </td>
   </tr>
 </table>
-
----
-
-### 📊 GitHub activity
-
-<div align="center">
-
-[![Update GitHub Stats](https://github.com/Region541981/Region541981/actions/workflows/stats.yml/badge.svg)](https://github.com/Region541981/Region541981/actions/workflows/stats.yml)
-
-<img src="./stats.svg" alt="GitHub statistics" width="860" />
-
-</div>
 
 ---
 
