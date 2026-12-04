@@ -1,13 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-banner.png" alt="Region54 — profile banner" width="100%" />
-
-
-# REGION54
-
-**DIGITAL TOOLS · AUTOMATION**
-
-Независимая разработка полезных цифровых продуктов
+<img src="./assets/profile-banner.png" alt="Region54 — digital tools and automation" width="100%" />
 
 <img alt="Открыт к коллаборациям" src="https://img.shields.io/badge/OPEN%20TO-COLLABORATION-35C8FF?style=for-the-badge&labelColor=071321" />
 <img alt="Новосибирск, Россия" src="https://img.shields.io/badge/BASED%20IN-NOVOSIBIRSK-35C8FF?style=for-the-badge&labelColor=071321" />
