@@ -322,9 +322,10 @@ async function main() {
       <stop offset="100%" stop-color="#5A281B" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="${W}" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#C15F3C" stop-opacity="0.95"/>
-      <stop offset="50%" stop-color="#8F432D" stop-opacity="0.6"/>
-      <stop offset="100%" stop-color="#5A281B" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#C15F3C" stop-opacity="1"/>
+      <stop offset="32%" stop-color="#C15F3C" stop-opacity="0.7"/>
+      <stop offset="58%" stop-color="#27272a" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#27272a" stop-opacity="1"/>
     </linearGradient>
     <clipPath id="barClip"><rect x="${barX}" y="${barY}" width="${barW}" height="${barH}" rx="${barH / 2}"/></clipPath>
   </defs>
@@ -332,7 +333,7 @@ async function main() {
   <rect x="0.75" y="0.75" width="${W - 1.5}" height="${H - 1.5}" rx="15.25" fill="url(#cardBg)"/>
   <rect x="0.75" y="0.75" width="${W - 1.5}" height="${H - 1.5}" rx="15.25" fill="url(#glow)"/>
   <rect x="0.75" y="0.75" width="${W - 1.5}" height="${H - 1.5}" rx="15.25" stroke="#27272a" stroke-width="1.5"/>
-  <path d="M1.5 16Q1.5 1.5 16 1.5H${W - 16}Q${W - 1.5} 1.5 ${W - 1.5} 16" stroke="#C15F3C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M0.75 16Q0.75 0.75 16 0.75H${W - 16}Q${W - 0.75} 0.75 ${W - 0.75} 16" stroke="url(#accent)" stroke-width="1.5" stroke-linecap="butt" stroke-linejoin="round" fill="none"/>
 
   <g>
     <circle cx="${PAD + 4}" cy="33" r="4" fill="#C15F3C">
