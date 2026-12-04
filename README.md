@@ -6,9 +6,9 @@
 
 <br />
 
-<img alt="Открыт к коллаборациям" src="https://img.shields.io/badge/open%20to%20collaboration-10b981?style=flat-square&labelColor=064e3b" />
+<img alt="Открыт к коллаборациям" src="https://img.shields.io/badge/open%20to%20collaboration-3d8fc4?style=flat-square&labelColor=003153" />
 <img alt="Новосибирск" src="https://img.shields.io/badge/Novosibirsk-Russia-18181b?style=flat-square&labelColor=09090b" />
-<img alt="Автообновление статистики" src="https://img.shields.io/badge/stats-auto--updated-18181b?style=flat-square&labelColor=09090b&logo=githubactions&logoColor=10b981" />
+<img alt="Автообновление статистики" src="https://img.shields.io/badge/stats-auto--updated-18181b?style=flat-square&labelColor=09090b&logo=githubactions&logoColor=3d8fc4" />
 
 </div>
 
@@ -67,7 +67,7 @@
 **Tooling**
 
 ![Git](https://img.shields.io/badge/Git-18181b?style=flat-square&logo=git&logoColor=f05032&labelColor=09090b)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-18181b?style=flat-square&logo=githubactions&logoColor=10b981&labelColor=09090b)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-18181b?style=flat-square&logo=githubactions&logoColor=3d8fc4&labelColor=09090b)
 ![npm](https://img.shields.io/badge/npm-18181b?style=flat-square&logo=npm&logoColor=cb3837&labelColor=09090b)
 ![Linux](https://img.shields.io/badge/Linux-18181b?style=flat-square&logo=linux&logoColor=fcc624&labelColor=09090b)
 

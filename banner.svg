@@ -2,16 +2,16 @@
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#09090b"/>
-      <stop offset="50%" stop-color="#18181b"/>
-      <stop offset="100%" stop-color="#064e3b"/>
+      <stop offset="50%" stop-color="#0e1620"/>
+      <stop offset="100%" stop-color="#003153"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#10b981"/>
-      <stop offset="50%" stop-color="#34d399"/>
-      <stop offset="100%" stop-color="#10b981"/>
+      <stop offset="0%" stop-color="#5aa9d6"/>
+      <stop offset="50%" stop-color="#2a6f97"/>
+      <stop offset="100%" stop-color="#003153"/>
     </linearGradient>
     <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
-      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#10b981" stroke-opacity="0.08" stroke-width="1"/>
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#5aa9d6" stroke-opacity="0.06" stroke-width="1"/>
     </pattern>
   </defs>
 
@@ -19,14 +19,14 @@
   <rect width="900" height="220" rx="16" fill="url(#grid)"/>
   <rect x="1" y="1" width="898" height="218" rx="15" stroke="url(#accent)" stroke-opacity="0.4" stroke-width="1.5"/>
 
-  <circle cx="800" cy="60" r="90" fill="#10b981" fill-opacity="0.12"/>
-  <circle cx="840" cy="170" r="60" fill="#10b981" fill-opacity="0.08"/>
+  <circle cx="800" cy="60" r="90" fill="#1e6a9e" fill-opacity="0.18"/>
+  <circle cx="840" cy="170" r="60" fill="#2a6f97" fill-opacity="0.12"/>
 
-  <rect x="48" y="42" width="128" height="26" rx="13" fill="#10b981" fill-opacity="0.15" stroke="#10b981" stroke-opacity="0.5"/>
-  <circle cx="64" cy="55" r="4" fill="#10b981">
+  <rect x="48" y="42" width="128" height="26" rx="13" fill="#2a6f97" fill-opacity="0.18" stroke="#5aa9d6" stroke-opacity="0.45"/>
+  <circle cx="64" cy="55" r="4" fill="#5aa9d6">
     <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
   </circle>
-  <text x="76" y="59" fill="#34d399" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" font-weight="600">ONLINE • DEV</text>
+  <text x="76" y="59" fill="#5aa9d6" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" font-weight="600">ONLINE • DEV</text>
 
   <text x="48" y="118" fill="#ffffff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="46" font-weight="800" letter-spacing="-1">Region54</text>
   <text x="48" y="152" fill="#a1a1aa" font-family="Segoe UI, Ubuntu, sans-serif" font-size="18" font-weight="400">Разработка веб-инструментов, UI-тем, плагинов и автоматизация</text>

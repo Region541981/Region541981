@@ -9,13 +9,13 @@
       <stop offset="100%" stop-color="#141417"/>
     </linearGradient>
     <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 40) rotate(135) scale(420 260)">
-      <stop offset="0%" stop-color="#10b981" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#2a6f97" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#003153" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#10b981" stop-opacity="0.9"/>
-      <stop offset="50%" stop-color="#34d399" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#5aa9d6" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#2a6f97" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#003153" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="barClip"><rect x="32" y="240" width="796" height="12" rx="6"/></clipPath>
   </defs>
@@ -26,10 +26,10 @@
   <path d="M17 1.5H843" stroke="url(#accent)" stroke-width="1.5"/>
 
   <g>
-    <circle cx="36" cy="33" r="4" fill="#10b981">
+    <circle cx="36" cy="33" r="4" fill="#5aa9d6">
       <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
     </circle>
-    <text x="48" y="37" fill="#34d399" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" letter-spacing="2">GITHUB STATS</text>
+    <text x="48" y="37" fill="#5aa9d6" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" letter-spacing="2">GITHUB STATS</text>
     <text x="32" y="72" fill="#fafafa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Roboto, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.6">Region54</text>
     <text x="32" y="92" fill="#71717a" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Roboto, sans-serif" font-size="12.5">@Region541981 · Developer &amp; toolmaker</text>
 
@@ -42,10 +42,10 @@
 
   <g>
   <rect x="32" y="112" width="187" height="78" rx="12" fill="#18181b" stroke="#27272a"/>
-  <rect x="32" y="112" width="3" height="78" rx="1.5" fill="#10b981" opacity="0.85"/>
+  <rect x="32" y="112" width="3" height="78" rx="1.5" fill="#2a6f97" opacity="0.85"/>
   <text x="50" y="137" fill="#71717a" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Roboto, sans-serif" font-size="10" font-weight="600" letter-spacing="1.4">REPOSITORIES</text>
   <text x="50" y="174" fill="#fafafa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Roboto, sans-serif" font-size="27" font-weight="700" letter-spacing="-0.5">7</text>
-  <g transform="translate(183 130)" fill="none" stroke="#10b981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></g>
+  <g transform="translate(183 130)" fill="none" stroke="#2a6f97" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></g>
 </g>
   <g>
   <rect x="235" y="112" width="187" height="78" rx="12" fill="#18181b" stroke="#27272a"/>

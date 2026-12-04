@@ -235,11 +235,11 @@ async function main() {
   languages = languages.slice(0, 4).map(([languageName, entry]) => ({
     name: languageName,
     share: entry.bytes / totalBytes,
-    color: LANGUAGE_COLORS[languageName] || entry.color || "#10b981"
+    color: LANGUAGE_COLORS[languageName] || entry.color || "#3d8fc4"
   }));
 
   if (languages.length === 0) {
-    languages = [{ name: "JavaScript", share: 1, color: "#10b981" }];
+    languages = [{ name: "JavaScript", share: 1, color: "#3d8fc4" }];
   }
 
   // ---------- layout ----------
@@ -305,13 +305,13 @@ async function main() {
       <stop offset="100%" stop-color="#141417"/>
     </linearGradient>
     <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 40) rotate(135) scale(420 260)">
-      <stop offset="0%" stop-color="#10b981" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#2a6f97" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#003153" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="${W}" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#10b981" stop-opacity="0.9"/>
-      <stop offset="50%" stop-color="#34d399" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#5aa9d6" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#2a6f97" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#003153" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="barClip"><rect x="${barX}" y="${barY}" width="${barW}" height="${barH}" rx="${barH / 2}"/></clipPath>
   </defs>
@@ -322,10 +322,10 @@ async function main() {
   <path d="M17 1.5H${W - 17}" stroke="url(#accent)" stroke-width="1.5"/>
 
   <g>
-    <circle cx="${PAD + 4}" cy="33" r="4" fill="#10b981">
+    <circle cx="${PAD + 4}" cy="33" r="4" fill="#5aa9d6">
       <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
     </circle>
-    <text x="${PAD + 16}" y="37" fill="#34d399" font-family="${MONO}" font-size="10" font-weight="600" letter-spacing="2">GITHUB STATS</text>
+    <text x="${PAD + 16}" y="37" fill="#5aa9d6" font-family="${MONO}" font-size="10" font-weight="600" letter-spacing="2">GITHUB STATS</text>
     <text x="${PAD}" y="72" fill="#fafafa" font-family="${FONT}" font-size="28" font-weight="700" letter-spacing="-0.6">${esc(name || login)}</text>
     <text x="${PAD}" y="92" fill="#71717a" font-family="${FONT}" font-size="12.5">@${esc(login)} · Developer &amp; toolmaker</text>
 
@@ -336,7 +336,7 @@ async function main() {
 
   <line x1="${PAD}" y1="104" x2="${W - PAD}" y2="104" stroke="#27272a" stroke-width="1"/>
 
-  ${statTile({ x: PAD, y: tileY, w: tileW, h: tileH, label: "REPOSITORIES", value: repositoryCount, icon: icons.repos, accent: "#10b981" })}
+  ${statTile({ x: PAD, y: tileY, w: tileW, h: tileH, label: "REPOSITORIES", value: repositoryCount, icon: icons.repos, accent: "#2a6f97" })}
   ${statTile({ x: PAD + tileW + tileGap, y: tileY, w: tileW, h: tileH, label: "COMMITS (1Y)", value: commitCount, icon: icons.commits, accent: "#38bdf8" })}
   ${statTile({ x: PAD + (tileW + tileGap) * 2, y: tileY, w: tileW, h: tileH, label: "TOTAL STARS", value: stars, icon: icons.star, accent: "#fbbf24" })}
   ${statTile({ x: PAD + (tileW + tileGap) * 3, y: tileY, w: tileW, h: tileH, label: "LANGUAGES", value: languageCount, icon: icons.languages, accent: "#a78bfa" })}
