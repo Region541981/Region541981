@@ -9,7 +9,7 @@
 
 ---
 
-### Обо мне
+### 👋 Обо мне
 
 Разрабатываю веб-продукты, инфраструктуру и инструменты автоматизации. Люблю продуманную архитектуру, аккуратные интерфейсы и решения, которые экономят время.
 
@@ -20,45 +20,51 @@
 
 ---
 
-### 🧭 Основные проекты
+### ◈ Основные проекты REGION54
 
-Ключевые направления разработки REGION54. Репозитории этих проектов закрыты; здесь — краткое публичное представление без раскрытия внутренней реализации.
+<sub>Флагманские направления разработки. Исходный код и внутренние материалы этих проектов не являются публичными.</sub>
 
 <table>
   <tr>
-    <td valign="top" width="50%">
+    <td width="50%" valign="top">
 
-#### ◈ Smetax
+<img src="https://img.shields.io/badge/01-PRODUCT-35C8FF?style=for-the-badge&labelColor=071321" />
 
-**Основной продукт REGION54**
+### ◼ SMETAX
 
-Самостоятельный продукт в разработке. Подробности реализации и исходный код находятся в закрытом репозитории.
+**Продуктовая разработка**
 
-<sub>PRIVATE PROJECT · REGION54</sub>
+Самостоятельный продукт REGION54. Развивается как отдельное направление с собственной логикой и пользовательским сценарием.
+
+<sub>PRIVATE · REGION54</sub>
 
 </td>
-    <td valign="top" width="50%">
+    <td width="50%" valign="top">
 
-#### ◈ TouchPortal-Web
+<img src="https://img.shields.io/badge/02-WEB%20PROJECT-35C8FF?style=for-the-badge&labelColor=071321" />
 
-**Веб-направление REGION54**
+### ◼ TouchPortal-Web
 
-Отдельный проект в экосистеме REGION54. Подробности реализации доступны в закрытом репозитории.
+**Веб-направление**
 
-<sub>PRIVATE PROJECT · REGION54</sub>
+Отдельный проект в экосистеме REGION54. Закрытая разработка.
+
+<sub>PRIVATE · REGION54</sub>
 
 </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
 
-#### ◈ Personal AI Agent Infrastructure
+<img src="https://img.shields.io/badge/03-PLATFORM-35C8FF?style=for-the-badge&labelColor=071321" />
+
+### ◼ Personal AI Agent Infrastructure
 
 **Инфраструктура для AI-агентов**
 
-Модульная control-plane платформа для запуска, координации и управления AI-агентами, моделями, инструментами, рабочими процессами и операционным состоянием. Сейчас развивается базовый backend и архитектурный фундамент; остальные модули находятся в проектировании и планировании.
+Модульная control-plane платформа для запуска, координации и управления AI-агентами, моделями, инструментами, рабочими процессами и операционным состоянием.
 
-<sub>PRIVATE PROJECT · EARLY DEVELOPMENT</sub>
+<sub>PRIVATE · EARLY DEVELOPMENT</sub>
 
 </td>
   </tr>
@@ -66,32 +72,67 @@
 
 ---
 
-### 🌐 Открытые проекты
+### ⟡ Открытые проекты
 
-Общедоступные разработки, инструменты и эксперименты — делюсь ими, чтобы ими могли воспользоваться другие.
+<sub>Инструменты, эксперименты и разработки, которыми можно пользоваться, изучать и развивать вместе.</sub>
 
 <table>
   <tr>
-    <td valign="top" width="50%">
+    <td width="50%" valign="top">
 
-#### 🎨 [DSH Palette Studio](https://github.com/Region541981/dsh-palette-studio)
+<img src="https://raw.githubusercontent.com/Region541981/dsh-palette-studio/main/docs/preview-top.png" width="100%" alt="DSH Palette Studio preview" />
 
-Студия оформления для **DeepSeek Harness**: готовые палитры, именованные темы, UI-токены с живым предпросмотром и кастомный логотип приложения.
+### 🎨 DSH Palette Studio
 
-`JavaScript` `UI Tokens` `npm`
+Студия оформления для **DeepSeek Harness**: готовые палитры, собственные темы, 19 UI-токенов и живой предпросмотр.
 
-[Репозиторий](https://github.com/Region541981/dsh-palette-studio) · [npm-пакет](https://www.npmjs.com/package/dsh-palette-studio)
+<img src="https://img.shields.io/npm/v/dsh-palette-studio?style=flat-square&color=35C8FF&label=npm" />
+<img src="https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript&logoColor=F7DF1E" />
+
+[Открыть репозиторий ↗](https://github.com/Region541981/dsh-palette-studio) · [npm ↗](https://www.npmjs.com/package/dsh-palette-studio)
 
 </td>
-    <td valign="top" width="50%">
+    <td width="50%" valign="top">
 
-#### 📊 [Online Smeta](https://github.com/Region541981/online--smeta)
+<img src="https://raw.githubusercontent.com/Region541981/dsh-token-analytics/main/docs/preview-dark.png" width="100%" alt="DSH Token Analytics preview" />
 
-Общедоступный веб-инструмент для расчёта, сравнения и формирования строительных смет.
+### 📊 DSH Token Analytics
 
-`PHP` `JavaScript` `CSS`
+Аналитическая панель для DeepSeek Harness: запросы, токены, кэш, модели, провайдеры и самые затратные сессии.
 
-[v1](https://github.com/Region541981/online--smeta) · [v2](https://github.com/Region541981/online--smeta2)
+<img src="https://img.shields.io/npm/v/dsh-token-analytics?style=flat-square&color=35C8FF&label=npm" />
+<img src="https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript&logoColor=F7DF1E" />
+
+[Открыть репозиторий ↗](https://github.com/Region541981/dsh-token-analytics) · [npm ↗](https://www.npmjs.com/package/dsh-token-analytics)
+
+</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/SMETA-LEGACY%20VERSION-35C8FF?style=for-the-badge&labelColor=071321" />
+
+### 🧮 Online Smeta
+
+Общедоступный инструмент для расчёта и работы со строительными сметами.
+
+<img src="https://img.shields.io/badge/PHP-18181b?style=flat-square&logo=php&logoColor=8892bf" />
+<img src="https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript&logoColor=F7DF1E" />
+
+[Открыть репозиторий ↗](https://github.com/Region541981/online--smeta)
+
+</td>
+    <td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/SMETA-NEXT%20VERSION-35C8FF?style=for-the-badge&labelColor=071321" />
+
+### 🧾 Online Smeta 2
+
+Следующая версия проекта Online Smeta. Отдельный общедоступный репозиторий.
+
+<img src="https://img.shields.io/badge/PUBLIC-REPOSITORY-35C8FF?style=flat-square&labelColor=071321" />
+
+[Открыть репозиторий ↗](https://github.com/Region541981/online--smeta2)
 
 </td>
   </tr>
@@ -99,73 +140,66 @@
 
 ---
 
-### 📊 Статистика GitHub
+### 📊 GitHub activity
 
 <div align="center">
 
 [![Update GitHub Stats](https://github.com/Region541981/Region541981/actions/workflows/stats.yml/badge.svg)](https://github.com/Region541981/Region541981/actions/workflows/stats.yml)
 
-<img src="./stats.svg" alt="Статистика GitHub: репозитории, коммиты за год, звёзды и распределение языков" width="860" />
+<img src="./stats.svg" alt="GitHub statistics" width="860" />
 
 </div>
 
 ---
 
-### 🧰 Стек технологий
+### 🧰 Технологии и инструменты
+
+<div align="center">
+
+![JavaScript](https://img.shields.io/badge/JavaScript-18181b?style=for-the-badge&logo=javascript&logoColor=f1e05a)
+![PHP](https://img.shields.io/badge/PHP-18181b?style=for-the-badge&logo=php&logoColor=8892bf)
+![Python](https://img.shields.io/badge/Python-18181b?style=for-the-badge&logo=python&logoColor=3776AB)
+![Node.js](https://img.shields.io/badge/Node.js-18181b?style=for-the-badge&logo=nodedotjs&logoColor=5fa04e)
+![Docker](https://img.shields.io/badge/Docker-18181b?style=for-the-badge&logo=docker&logoColor=2496ed)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-18181b?style=for-the-badge&logo=githubactions&logoColor=3d8fc4)
+![Linux](https://img.shields.io/badge/Linux-18181b?style=for-the-badge&logo=linux&logoColor=fcc624)
+
+</div>
+
+---
+
+### ⚡ Направления
 
 <table>
   <tr>
-    <td valign="top" width="33%">
+    <td width="33%" valign="top">
 
-**Frontend**
+**◈ Интерфейсы**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript&logoColor=f1e05a&labelColor=09090b)
-![HTML5](https://img.shields.io/badge/HTML5-18181b?style=flat-square&logo=html5&logoColor=e34c26&labelColor=09090b)
-![CSS3](https://img.shields.io/badge/CSS3-18181b?style=flat-square&logo=css3&logoColor=38bdf8&labelColor=09090b)
-![UI Tokens](https://img.shields.io/badge/UI%20tokens-18181b?style=flat-square&labelColor=09090b)
+Темы, UI-токены, дизайн-системы и пользовательские инструменты.
 
 </td>
-    <td valign="top" width="33%">
+    <td width="33%" valign="top">
 
-**Backend**
+**◈ Автоматизация**
 
-![PHP](https://img.shields.io/badge/PHP-18181b?style=flat-square&logo=php&logoColor=8892bf&labelColor=09090b)
-![Node.js](https://img.shields.io/badge/Node.js-18181b?style=flat-square&logo=nodedotjs&logoColor=5fa04e&labelColor=09090b)
-![REST API](https://img.shields.io/badge/REST%20API-18181b?style=flat-square&labelColor=09090b)
-![Docker](https://img.shields.io/badge/Docker-18181b?style=flat-square&logo=docker&logoColor=2496ed&labelColor=09090b)
+Скрипты, интеграции, API и GitHub Actions.
 
 </td>
-    <td valign="top" width="33%">
+    <td width="33%" valign="top">
 
-**Tooling**
+**◈ Инфраструктура**
 
-![Git](https://img.shields.io/badge/Git-18181b?style=flat-square&logo=git&logoColor=f05032&labelColor=09090b)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-18181b?style=flat-square&logo=githubactions&logoColor=3d8fc4&labelColor=09090b)
-![npm](https://img.shields.io/badge/npm-18181b?style=flat-square&logo=npm&logoColor=cb3837&labelColor=09090b)
-![Linux](https://img.shields.io/badge/Linux-18181b?style=flat-square&logo=linux&logoColor=fcc624&labelColor=09090b)
+Архитектура приложений, веб-сервисы и AI-инструменты.
 
 </td>
   </tr>
 </table>
 
----
-
-### ⚡ Чем могу помочь
-
-> **Интерфейсы и темы** — палитры, дизайн-токены, тёмные темы, аккуратные компоненты.
->
-> **Автоматизация** — скрипты, генераторы, интеграции с API и GitHub Actions.
->
-> **Веб-инструменты и инфраструктура** — прикладные сервисы, архитектура приложений и AI-инструменты.
-
----
-
 <div align="center">
 
-```diff
-+ Заглядывайте в открытые репозитории — буду рад звёздам ⭐ и обратной связи!
-```
+**REGION54** · Digital tools · Engineering · Automation
 
-<sub>⚡ Статистика и карточка профиля обновляются автоматически через GitHub Actions каждые 12 часов.</sub>
+<sub>Заглядывайте в открытые проекты — буду рад звёздам ⭐ и обратной связи.</sub>
 
 </div>
