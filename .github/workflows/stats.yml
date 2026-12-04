@@ -29,6 +29,7 @@ jobs:
 
       - name: Generate stats SVG
         env:
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node generate-stats.js
 

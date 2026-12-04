@@ -3,9 +3,11 @@
 /**
  * Generates a GitHub stats card (stats.svg) for the profile README.
  *
- * Data source: GitHub REST API v3.
- * Auth: set GITHUB_TOKEN (or GH_TOKEN) to raise the rate limit; the script
- * also works unauthenticated for public data.
+ * Data source: GitHub GraphQL API v4. When the token can see private
+ * repositories, they are included in the repository, star, commit and
+ * language totals.
+ *
+ * Auth: GH_TOKEN (preferred) or GITHUB_TOKEN with `repo` scope.
  *
  * Run: node generate-stats.js
  */
@@ -14,16 +16,47 @@ const fs = require("fs");
 const path = require("path");
 
 const USERNAME = "Region541981";
-const API = "https://api.github.com";
+const GRAPHQL_URL = "https://api.github.com/graphql";
 const OUTPUT = path.join(__dirname, "stats.svg");
-const TOKEN = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || "";
+const TOKEN = process.env.GH_TOKEN || process.env.GITHUB_TOKEN || "";
+const USING_FALLBACK_TOKEN = !process.env.GH_TOKEN && Boolean(process.env.GITHUB_TOKEN);
 
-const HEADERS = {
-  Accept: "application/vnd.github+json",
-  "User-Agent": "Region541981-stats-card",
-  "X-GitHub-Api-Version": "2022-11-28",
-  ...(TOKEN ? { Authorization: "Bearer " + TOKEN } : {})
-};
+const PROFILE_QUERY = `
+query ProfileStats($login: String!, $after: String) {
+  user(login: $login) {
+    login
+    name
+    contributionsCollection {
+      totalCommitContributions
+      restrictedContributionsCount
+    }
+    repositories(
+      ownerAffiliations: OWNER
+      isFork: false
+      first: 100
+      after: $after
+      orderBy: { field: PUSHED_AT, direction: DESC }
+    ) {
+      totalCount
+      pageInfo {
+        hasNextPage
+        endCursor
+      }
+      nodes {
+        stargazerCount
+        languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {
+          edges {
+            size
+            node {
+              name
+              color
+            }
+          }
+        }
+      }
+    }
+  }
+}`;
 
 const LANGUAGE_COLORS = {
   JavaScript: "#f1e05a",
@@ -56,42 +89,109 @@ function esc(value) {
   });
 }
 
-async function fetchJson(url, attempts = 3) {
+async function fetchGraphQL(query, variables, attempts = 3) {
+  if (!TOKEN) {
+    throw new Error(
+      "GitHub token is missing. Set GH_TOKEN (preferred) or GITHUB_TOKEN with `repo` scope."
+    );
+  }
+
   let lastError;
   for (let attempt = 0; attempt < attempts; attempt += 1) {
     try {
-      const res = await fetch(url, { headers: HEADERS });
-      if (res.ok) return await res.json();
+      const res = await fetch(GRAPHQL_URL, {
+        method: "POST",
+        headers: {
+          Authorization: `Bearer ${TOKEN}`,
+          Accept: "application/json",
+          "Content-Type": "application/json",
+          "User-Agent": "Region541981-stats-card"
+        },
+        body: JSON.stringify({ query, variables })
+      });
 
-      const body = await res.text();
-      const message = `GitHub API ${res.status} for ${url}: ${body.slice(0, 240)}`;
-      const retryable = res.status === 403 || res.status === 429 || res.status >= 500;
-      if (!retryable) throw new Error(message);
-
-      lastError = new Error(message);
-      if (res.status === 403 && /rate limit/i.test(body)) {
-        const reset = res.headers.get("x-ratelimit-reset");
-        if (reset) {
-          lastError.message += ` (rate limit resets at ${new Date(Number(reset) * 1000).toISOString()})`;
-        }
+      const raw = await res.text();
+      let payload;
+      try {
+        payload = JSON.parse(raw);
+      } catch {
+        throw new Error(`GitHub GraphQL returned invalid JSON (HTTP ${res.status}): ${raw.slice(0, 240)}`);
       }
+
+      if (Array.isArray(payload.errors) && payload.errors.length > 0) {
+        const details = payload.errors.map((err) => err.message).join("; ");
+        const error = new Error(`GitHub GraphQL error (HTTP ${res.status}): ${details}`);
+        error.retryable = res.status === 403 || res.status === 429 || res.status >= 500;
+        throw error;
+      }
+      if (!res.ok) {
+        const apiMessage = payload.message ? ` — ${payload.message}` : "";
+        const error = new Error(`GitHub GraphQL HTTP ${res.status}${apiMessage}: ${raw.slice(0, 240)}`);
+        error.retryable = res.status === 403 || res.status === 429 || res.status >= 500;
+        throw error;
+      }
+      if (!payload.data) {
+        throw new Error("GitHub GraphQL returned no data");
+      }
+
+      return payload.data;
     } catch (err) {
       lastError = err;
+      if (err.retryable === false) throw err;
+      if (attempt < attempts - 1) await sleep(1000 * (attempt + 1));
     }
-    if (attempt < attempts - 1) await sleep(1000 * (attempt + 1));
   }
+
   throw lastError;
 }
 
-async function fetchAllRepos() {
-  const repos = [];
-  for (let page = 1; page <= 10; page += 1) {
-    const batch = await fetchJson(`${API}/users/${USERNAME}/repos?per_page=100&page=${page}&sort=pushed`);
-    if (!Array.isArray(batch)) throw new Error("Unexpected repositories payload from GitHub API");
-    repos.push(...batch);
-    if (batch.length < 100) break;
+async function fetchProfile() {
+  let login = USERNAME;
+  let name = "";
+  let repositoryCount = 0;
+  let stars = 0;
+  let commitCount = 0;
+  const languageBytes = new Map();
+  let after = null;
+
+  for (let page = 0; page < 20; page += 1) {
+    const data = await fetchGraphQL(PROFILE_QUERY, { login: USERNAME, after });
+    const user = data && data.user;
+    if (!user) {
+      throw new Error(
+        `GitHub user "${USERNAME}" was not found. Check that the token is valid and has access to the account.`
+      );
+    }
+
+    login = user.login || login;
+    name = user.name || name;
+
+    const contributions = user.contributionsCollection || {};
+    commitCount =
+      (contributions.totalCommitContributions || 0) + (contributions.restrictedContributionsCount || 0);
+
+    const repositories = user.repositories;
+    if (!repositories) break;
+
+    repositoryCount = repositories.totalCount || repositoryCount;
+
+    for (const repo of repositories.nodes || []) {
+      stars += repo.stargazerCount || 0;
+      for (const edge of (repo.languages && repo.languages.edges) || []) {
+        const language = edge.node && edge.node.name;
+        if (!language) continue;
+        const entry = languageBytes.get(language) || { bytes: 0, color: null };
+        entry.bytes += edge.size || 0;
+        entry.color = entry.color || (edge.node.color || null);
+        languageBytes.set(language, entry);
+      }
+    }
+
+    if (!repositories.pageInfo || !repositories.pageInfo.hasNextPage) break;
+    after = repositories.pageInfo.endCursor;
   }
-  return repos;
+
+  return { login, name, repositoryCount, stars, commitCount, languageBytes };
 }
 
 function formatPercent(share) {
@@ -113,39 +213,33 @@ function statTile({ x, y, w, h, label, value, icon, accent }) {
 }
 
 async function main() {
-  const user = await fetchJson(`${API}/users/${USERNAME}`);
-  const repos = await fetchAllRepos();
+  if (!TOKEN) {
+    console.error("GH_TOKEN / GITHUB_TOKEN is not set.");
+    console.error("Set one of them to a token with `repo` scope, then run the script again.");
+    process.exit(1);
+  }
+  if (USING_FALLBACK_TOKEN) {
+    console.warn(
+      "GH_TOKEN is not set — falling back to GITHUB_TOKEN. Private repositories may not be visible."
+    );
+  }
 
-  const ownRepos = repos.filter((repo) => !repo.fork);
-  const stars = ownRepos.reduce((sum, repo) => sum + (repo.stargazers_count || 0), 0);
-  const followers = user.followers || 0;
-  const publicRepos = user.public_repos ?? ownRepos.length;
+  const profile = await fetchProfile();
+  const { login, name, repositoryCount, stars, commitCount } = profile;
 
-  // Aggregate language bytes across owned repositories for a real distribution.
-  const languageBytes = {};
-  await Promise.all(
-    ownRepos.map(async (repo) => {
-      try {
-        const langs = await fetchJson(`${API}/repos/${USERNAME}/${repo.name}/languages`);
-        for (const [lang, bytes] of Object.entries(langs || {})) {
-          languageBytes[lang] = (languageBytes[lang] || 0) + bytes;
-        }
-      } catch (err) {
-        console.warn(`Warning: could not read languages for ${repo.name}: ${err.message}`);
-        if (repo.language) languageBytes[repo.language] = (languageBytes[repo.language] || 0) + 1;
-      }
-    })
-  );
-
-  let languages = Object.entries(languageBytes)
-    .filter(([, bytes]) => bytes > 0)
-    .sort((a, b) => b[1] - a[1]);
+  let languages = [...profile.languageBytes.entries()]
+    .filter(([, entry]) => entry.bytes > 0)
+    .sort((a, b) => b[1].bytes - a[1].bytes);
   const languageCount = languages.length;
-  const totalBytes = languages.reduce((sum, [, bytes]) => sum + bytes, 0) || 1;
-  languages = languages.slice(0, 4).map(([name, bytes]) => ({ name, share: bytes / totalBytes }));
+  const totalBytes = languages.reduce((sum, [, entry]) => sum + entry.bytes, 0) || 1;
+  languages = languages.slice(0, 4).map(([languageName, entry]) => ({
+    name: languageName,
+    share: entry.bytes / totalBytes,
+    color: LANGUAGE_COLORS[languageName] || entry.color || "#10b981"
+  }));
 
   if (languages.length === 0) {
-    languages = [{ name: "JavaScript", share: 1 }];
+    languages = [{ name: "JavaScript", share: 1, color: "#10b981" }];
   }
 
   // ---------- layout ----------
@@ -167,23 +261,21 @@ async function main() {
 
   let cursor = barX;
   let segments = "";
-  languages.forEach((lang, index) => {
+  languages.forEach((language, index) => {
     const isLast = index === languages.length - 1;
-    const width = isLast ? barX + barW - cursor : Math.max(1, available * lang.share);
-    const color = LANGUAGE_COLORS[lang.name] || "#10b981";
-    segments += `<rect x="${cursor.toFixed(2)}" y="${barY}" width="${width.toFixed(2)}" height="${barH}" fill="${color}"/>`;
+    const width = isLast ? barX + barW - cursor : Math.max(1, available * language.share);
+    segments += `<rect x="${cursor.toFixed(2)}" y="${barY}" width="${width.toFixed(2)}" height="${barH}" fill="${language.color}"/>`;
     cursor += width + barGap;
   });
 
   let legend = "";
   const legendCol = CONTENT / 4;
-  languages.forEach((lang, index) => {
+  languages.forEach((language, index) => {
     const x = PAD + index * legendCol;
-    const color = LANGUAGE_COLORS[lang.name] || "#10b981";
     legend +=
-      `<circle cx="${(x + 4).toFixed(1)}" cy="271" r="4" fill="${color}"/>` +
+      `<circle cx="${(x + 4).toFixed(1)}" cy="271" r="4" fill="${language.color}"/>` +
       `<text x="${(x + 14).toFixed(1)}" y="275" fill="#d4d4d8" font-family="${FONT}" font-size="12" font-weight="500">` +
-      `${esc(lang.name)}<tspan dx="7" fill="#71717a" font-weight="400">${formatPercent(lang.share)}</tspan></text>`;
+      `${esc(language.name)}<tspan dx="7" fill="#71717a" font-weight="400">${formatPercent(language.share)}</tspan></text>`;
   });
 
   const updated = new Date().toLocaleDateString("en-GB", {
@@ -195,15 +287,17 @@ async function main() {
 
   const icons = {
     repos: '<path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/>',
+    commits: '<circle cx="12" cy="12" r="4"/><path d="M1.5 12H8M16 12h6.5"/>',
     star: '<path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/>',
-    followers: '<path d="M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
     languages: '<path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/>'
   };
+
+  const topLanguagesText = languages.map((language) => `${language.name} ${formatPercent(language.share)}`).join(", ");
 
   const svg = `<?xml version="1.0" encoding="UTF-8"?>
 <svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="statsTitle statsDesc">
   <title id="statsTitle">GitHub statistics for ${esc(USERNAME)}</title>
-  <desc id="statsDesc">${esc(publicRepos)} public repositories, ${esc(stars)} stars, ${esc(followers)} followers. Top languages: ${esc(languages.map((l) => l.name).join(", "))}.</desc>
+  <desc id="statsDesc">${esc(repositoryCount)} repositories (public and private), ${esc(commitCount)} commits in the last year, ${esc(stars)} stars. Top languages: ${esc(topLanguagesText)}.</desc>
   <defs>
     <linearGradient id="cardBg" x1="0" y1="0" x2="${W}" y2="${H}" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#09090b"/>
@@ -232,8 +326,8 @@ async function main() {
       <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
     </circle>
     <text x="${PAD + 16}" y="37" fill="#34d399" font-family="${MONO}" font-size="10" font-weight="600" letter-spacing="2">GITHUB STATS</text>
-    <text x="${PAD}" y="72" fill="#fafafa" font-family="${FONT}" font-size="28" font-weight="700" letter-spacing="-0.6">${esc(user.name || user.login)}</text>
-    <text x="${PAD}" y="92" fill="#71717a" font-family="${FONT}" font-size="12.5">@${esc(user.login)} · Developer &amp; toolmaker</text>
+    <text x="${PAD}" y="72" fill="#fafafa" font-family="${FONT}" font-size="28" font-weight="700" letter-spacing="-0.6">${esc(name || login)}</text>
+    <text x="${PAD}" y="92" fill="#71717a" font-family="${FONT}" font-size="12.5">@${esc(login)} · Developer &amp; toolmaker</text>
 
     <text x="${W - PAD}" y="33" text-anchor="end" fill="#52525b" font-family="${MONO}" font-size="10" font-weight="600" letter-spacing="1.6">UPDATED</text>
     <text x="${W - PAD}" y="55" text-anchor="end" fill="#d4d4d8" font-family="${FONT}" font-size="12.5">${esc(updated)}</text>
@@ -242,13 +336,13 @@ async function main() {
 
   <line x1="${PAD}" y1="104" x2="${W - PAD}" y2="104" stroke="#27272a" stroke-width="1"/>
 
-  ${statTile({ x: PAD, y: tileY, w: tileW, h: tileH, label: "REPOSITORIES", value: publicRepos, icon: icons.repos, accent: "#10b981" })}
-  ${statTile({ x: PAD + tileW + tileGap, y: tileY, w: tileW, h: tileH, label: "TOTAL STARS", value: stars, icon: icons.star, accent: "#fbbf24" })}
-  ${statTile({ x: PAD + (tileW + tileGap) * 2, y: tileY, w: tileW, h: tileH, label: "FOLLOWERS", value: followers, icon: icons.followers, accent: "#38bdf8" })}
+  ${statTile({ x: PAD, y: tileY, w: tileW, h: tileH, label: "REPOSITORIES", value: repositoryCount, icon: icons.repos, accent: "#10b981" })}
+  ${statTile({ x: PAD + tileW + tileGap, y: tileY, w: tileW, h: tileH, label: "COMMITS (1Y)", value: commitCount, icon: icons.commits, accent: "#38bdf8" })}
+  ${statTile({ x: PAD + (tileW + tileGap) * 2, y: tileY, w: tileW, h: tileH, label: "TOTAL STARS", value: stars, icon: icons.star, accent: "#fbbf24" })}
   ${statTile({ x: PAD + (tileW + tileGap) * 3, y: tileY, w: tileW, h: tileH, label: "LANGUAGES", value: languageCount, icon: icons.languages, accent: "#a78bfa" })}
 
   <text x="${PAD}" y="222" fill="#71717a" font-family="${MONO}" font-size="10" font-weight="600" letter-spacing="1.5">LANGUAGE DISTRIBUTION</text>
-  <text x="${W - PAD}" y="222" text-anchor="end" fill="#3f3f46" font-family="${MONO}" font-size="10" letter-spacing="1">by code volume</text>
+  <text x="${W - PAD}" y="222" text-anchor="end" fill="#3f3f46" font-family="${MONO}" font-size="10" letter-spacing="1">public + private</text>
 
   <rect x="${barX}" y="${barY}" width="${barW}" height="${barH}" rx="${barH / 2}" fill="#27272a"/>
   <g clip-path="url(#barClip)">${segments}</g>
@@ -259,13 +353,17 @@ async function main() {
 
   fs.writeFileSync(OUTPUT, svg, "utf8");
   console.log(
-    `stats.svg generated: ${publicRepos} repos, ${stars} stars, ${followers} followers, ` +
-      `${languageCount} languages (${languages.map((l) => `${l.name} ${formatPercent(l.share)}`).join(", ")})`
+    `stats.svg generated: ${repositoryCount} repos, ${commitCount} commits (1y), ${stars} stars, ` +
+      `${languageCount} languages (${topLanguagesText})`
   );
 }
 
 main().catch((err) => {
   console.error("Failed to generate stats.svg:", err.message || err);
-  if (!TOKEN) console.error("Hint: set GITHUB_TOKEN to avoid the 60 requests/hour limit.");
+  if (!TOKEN) {
+    console.error("Hint: set GH_TOKEN (preferred) or GITHUB_TOKEN with `repo` scope.");
+  } else {
+    console.error("Hint: make sure the token has `repo` scope to include private repositories.");
+  }
   process.exit(1);
 });

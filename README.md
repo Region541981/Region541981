@@ -32,7 +32,7 @@
 
 [![Update GitHub Stats](https://github.com/Region541981/Region541981/actions/workflows/stats.yml/badge.svg)](https://github.com/Region541981/Region541981/actions/workflows/stats.yml)
 
-<img src="./stats.svg" alt="Статистика GitHub: репозитории, звёзды, подписчики и распределение языков" width="860" />
+<img src="./stats.svg" alt="Статистика GitHub: репозитории, коммиты за год, звёзды и распределение языков" width="860" />
 
 </div>
 
