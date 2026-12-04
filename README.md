@@ -49,12 +49,12 @@
 
 Веб-пульт для управления компьютером с iPad, планшета или телефона. Настраиваемые кнопки запускают приложения, команды и горячие клавиши, помогая автоматизировать повседневные задачи. Поддерживает старые устройства, включая iPad 2 с iOS 9.3.5+.
 
-<img src="./assets/projects/TouchPortal-Web/screenshots/overview.png" width="100%" alt="TouchPortal-Web — главный экран" />
+<p align="center"><img src="./assets/projects/TouchPortal-Web/screenshots/overview.png" width="560" alt="TouchPortal-Web — главный экран" /></p>
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/projects/TouchPortal-Web/screenshots/settings-general.png" width="100%" alt="TouchPortal-Web — общие настройки" /></td>
-    <td width="50%"><img src="./assets/projects/TouchPortal-Web/screenshots/settings-advanced.png" width="100%" alt="TouchPortal-Web — расширенные настройки" /></td>
+    <td width="50%" align="center"><img src="./assets/projects/TouchPortal-Web/screenshots/settings-general.png" width="280" alt="TouchPortal-Web — общие настройки" /></td>
+    <td width="50%" align="center"><img src="./assets/projects/TouchPortal-Web/screenshots/settings-advanced.png" width="280" alt="TouchPortal-Web — расширенные настройки" /></td>
   </tr>
 </table>
 
