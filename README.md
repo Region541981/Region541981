@@ -47,7 +47,16 @@
 
 **Веб-направление**
 
-Отдельный проект в экосистеме REGION54. Закрытая разработка.
+Веб-пульт для управления компьютером с iPad, планшета или телефона. Настраиваемые кнопки запускают приложения, команды и горячие клавиши, помогая автоматизировать повседневные задачи. Поддерживает старые устройства, включая iPad 2 с iOS 9.3.5+.
+
+<img src="./assets/projects/TouchPortal-Web/screenshots/overview.png" width="100%" alt="TouchPortal-Web — главный экран" />
+
+<table>
+  <tr>
+    <td width="50%"><img src="./assets/projects/TouchPortal-Web/screenshots/settings-general.png" width="100%" alt="TouchPortal-Web — общие настройки" /></td>
+    <td width="50%"><img src="./assets/projects/TouchPortal-Web/screenshots/settings-advanced.png" width="100%" alt="TouchPortal-Web — расширенные настройки" /></td>
+  </tr>
+</table>
 
 <sub>PRIVATE · REGION54</sub>
 
