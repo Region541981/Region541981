@@ -253,6 +253,14 @@ async function main() {
   // ---------- layout ----------
   const W = 860;
   const H = 340;
+
+  // ---------- animated outer border ----------
+  const SPEED = "14s";
+  const DIRECTION = "ccw";
+  const GLOW_LEN = 220;
+  const dashFrom = DIRECTION === "ccw" ? "0" : "1000";
+  const dashTo = DIRECTION === "ccw" ? "1000" : "0";
+  const gapLen = 1000 - GLOW_LEN;
   const PAD = 32;
   const CONTENT = W - PAD * 2;
   const tileGap = 16;
@@ -318,22 +326,29 @@ async function main() {
       <stop offset="100%" stop-color="#141417"/>
     </linearGradient>
     <radialGradient id="outerGlow" cx="12%" cy="0%" r="55%" fx="12%" fy="0%">
-      <stop offset="0%" stop-color="#ea580c" stop-opacity="0.18"/>
-      <stop offset="55%" stop-color="#ea580c" stop-opacity="0.04"/>
+      <stop offset="0%" stop-color="#ea580c" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#ea580c" stop-opacity="0.03"/>
       <stop offset="100%" stop-color="#141417" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="frameStroke" x1="0%" y1="0%" x2="55%" y2="35%">
-      <stop offset="0%" stop-color="#f97316" stop-opacity="0.95"/>
-      <stop offset="30%" stop-color="#ea580c" stop-opacity="0.45"/>
-      <stop offset="62%" stop-color="#303036" stop-opacity="1"/>
-      <stop offset="100%" stop-color="#303036" stop-opacity="1"/>
-    </linearGradient>
+    <filter id="neonBlur" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+    </filter>
     <clipPath id="barClip"><rect x="${barX}" y="${barY}" width="${barW}" height="${barH}" rx="${barH / 2}"/></clipPath>
   </defs>
 
-  <rect x="0.75" y="0.75" width="${W - 1.5}" height="${H - 1.5}" rx="15.25" fill="url(#cardBg)"/>
+  <!-- Card background and permanent neutral border -->
+  <rect x="0.75" y="0.75" width="${W - 1.5}" height="${H - 1.5}" rx="15.25" fill="#141417" stroke="#303036" stroke-width="1.3"/>
   <rect x="0.75" y="0.75" width="${W - 1.5}" height="${H - 1.5}" rx="15.25" fill="url(#outerGlow)"/>
-  <rect x="0.75" y="0.75" width="${W - 1.5}" height="${H - 1.5}" rx="15.25" stroke="url(#frameStroke)" stroke-width="1.5"/>
+
+  <!-- Soft moving neon halo -->
+  <rect x="0.75" y="0.75" width="${W - 1.5}" height="${H - 1.5}" rx="15.25" fill="none" stroke="#f97316" stroke-width="2.6" stroke-linecap="round" opacity="0.55" filter="url(#neonBlur)" pathLength="1000" stroke-dasharray="${GLOW_LEN} ${gapLen}">
+    <animate attributeName="stroke-dashoffset" from="${dashFrom}" to="${dashTo}" dur="${SPEED}" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Crisp moving neon core -->
+  <rect x="0.75" y="0.75" width="${W - 1.5}" height="${H - 1.5}" rx="15.25" fill="none" stroke="#fb923c" stroke-width="1.6" stroke-linecap="round" pathLength="1000" stroke-dasharray="${GLOW_LEN} ${gapLen}">
+    <animate attributeName="stroke-dashoffset" from="${dashFrom}" to="${dashTo}" dur="${SPEED}" repeatCount="indefinite"/>
+  </rect>
 
 
   <g>
