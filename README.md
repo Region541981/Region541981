@@ -1,14 +1,19 @@
 <div align="center">
 
-<img alt="Открыт к коллаборациям" src="https://img.shields.io/badge/open%20to%20collaboration-3d8fc4?style=flat-square&labelColor=003153" />
-<img alt="Новосибирск" src="https://img.shields.io/badge/Novosibirsk-Russia-18181b?style=flat-square&labelColor=09090b" />
-<img alt="Автообновление статистики" src="https://img.shields.io/badge/stats-auto--updated-18181b?style=flat-square&labelColor=09090b&logo=githubactions&logoColor=3d8fc4" />
+# REGION54
+
+**DIGITAL TOOLS · AUTOMATION**
+
+Независимая разработка полезных цифровых продуктов
+
+<img alt="Открыт к коллаборациям" src="https://img.shields.io/badge/OPEN%20TO-COLLABORATION-35C8FF?style=for-the-badge&labelColor=071321" />
+<img alt="Новосибирск, Россия" src="https://img.shields.io/badge/BASED%20IN-NOVOSIBIRSK-35C8FF?style=for-the-badge&labelColor=071321" />
 
 </div>
 
 ---
 
-### Привет, я Region54 👋
+### Обо мне
 
 Разрабатываю веб-инструменты и автоматизацию: от UI-тем и палитр до сметных сервисов.
 Люблю аккуратные интерфейсы, тёмные темы и решения, которые экономят время.
