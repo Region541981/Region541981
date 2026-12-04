@@ -201,10 +201,18 @@ function formatPercent(share) {
 }
 
 function statTile({ x, y, w, h, label, value, icon, accent }) {
+  const gradId = `card-grad-${Math.round(x)}-${Math.round(y)}`;
   return [
     `<g>`,
-    `  <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="#18181b" stroke="#303036" stroke-width="1.2"/>`,
-    `  <path d="M ${x + 12} ${y + 1.5} Q ${x + 1.5} ${y + 1.5} ${x + 1.5} ${y + 12} V ${y + h - 12} Q ${x + 1.5} ${y + h - 1.5} ${x + 12} ${y + h - 1.5}" stroke="${accent}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>`,
+    `  <defs>`,
+    `    <linearGradient id="${gradId}" x1="0%" y1="0%" x2="100%" y2="0%">`,
+    `      <stop offset="0%" stop-color="${accent}" stop-opacity="1"/>`,
+    `      <stop offset="28%" stop-color="${accent}" stop-opacity="0.65"/>`,
+    `      <stop offset="55%" stop-color="#303036" stop-opacity="1"/>`,
+    `      <stop offset="100%" stop-color="#303036" stop-opacity="1"/>`,
+    `    </linearGradient>`,
+    `  </defs>`,
+    `  <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="#18181b" stroke="url(#${gradId})" stroke-width="1.4"/>`,
     `  <text x="${x + 18}" y="${y + 25}" fill="#71717a" font-family="${FONT}" font-size="10" font-weight="600" letter-spacing="1.4">${esc(label)}</text>`,
     `  <text x="${x + 18}" y="${y + 62}" fill="#fafafa" font-family="${FONT}" font-size="27" font-weight="700" letter-spacing="-0.5">${esc(value)}</text>`,
     `  <g transform="translate(${x + w - 36} ${y + 18})" fill="none" stroke="${accent}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">${icon}</g>`,
