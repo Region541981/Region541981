@@ -2,8 +2,8 @@
 
 <img src="./assets/profile-banner-clean.svg" alt="Region54 — digital tools and automation" width="100%" />
 
-<img alt="Открыт к коллаборациям" src="https://img.shields.io/badge/OPEN%20TO-COLLABORATION-35C8FF?style=for-the-badge&labelColor=071321" />
-<img alt="Новосибирск, Россия" src="https://img.shields.io/badge/BASED%20IN-NOVOSIBIRSK-35C8FF?style=for-the-badge&labelColor=071321" />
+<img alt="Открыт к коллаборациям" src="https://img.shields.io/badge/OPEN%20TO-COLLABORATION-C15F3C?style=for-the-badge&labelColor=071321" />
+<img alt="Новосибирск, Россия" src="https://img.shields.io/badge/BASED%20IN-NOVOSIBIRSK-C15F3C?style=for-the-badge&labelColor=071321" />
 
 </div>
 
@@ -28,7 +28,7 @@
   <tr>
     <td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/01-PRODUCT-35C8FF?style=for-the-badge&labelColor=071321" />
+<img src="https://img.shields.io/badge/01-PRODUCT-C15F3C?style=for-the-badge&labelColor=071321" />
 
 ### ◼ SMETAX
 
@@ -47,7 +47,7 @@
 
 Веб-пульт для управления компьютером с iPad, планшета или телефона. Настраиваемые кнопки запускают приложения, команды и горячие клавиши. Работает даже на старых устройствах, включая iPad 2 с iOS 9.3.5+.
 
-<img src="https://img.shields.io/badge/PRIVATE-REGION54-35C8FF?style=flat-square&labelColor=071321" />
+<img src="https://img.shields.io/badge/PRIVATE-REGION54-C15F3C?style=flat-square&labelColor=071321" />
 
 <sub>Скриншоты: [общие настройки](./assets/projects/TouchPortal-Web/screenshots/settings-general.png) · [расширенные настройки](./assets/projects/TouchPortal-Web/screenshots/settings-advanced.png)</sub>
 
@@ -56,7 +56,7 @@
   <tr>
     <td colspan="2" valign="top">
 
-<img src="https://img.shields.io/badge/03-PLATFORM-35C8FF?style=for-the-badge&labelColor=071321" />
+<img src="https://img.shields.io/badge/03-PLATFORM-C15F3C?style=for-the-badge&labelColor=071321" />
 
 ### ◼ Personal AI Agent Infrastructure
 
@@ -86,7 +86,7 @@
 
 Студия оформления для **DeepSeek Harness**: готовые палитры, собственные темы, 19 UI-токенов и живой предпросмотр.
 
-<img src="https://img.shields.io/npm/v/dsh-palette-studio?style=flat-square&color=35C8FF&label=npm" />
+<img src="https://img.shields.io/npm/v/dsh-palette-studio?style=flat-square&color=C15F3C&label=npm" />
 <img src="https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript&logoColor=F7DF1E" />
 
 [Открыть репозиторий ↗](https://github.com/Region541981/dsh-palette-studio) · [npm ↗](https://www.npmjs.com/package/dsh-palette-studio)
@@ -100,7 +100,7 @@
 
 Аналитическая панель для DeepSeek Harness: запросы, токены, кэш, модели, провайдеры и самые затратные сессии.
 
-<img src="https://img.shields.io/npm/v/dsh-token-analytics?style=flat-square&color=35C8FF&label=npm" />
+<img src="https://img.shields.io/npm/v/dsh-token-analytics?style=flat-square&color=C15F3C&label=npm" />
 <img src="https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript&logoColor=F7DF1E" />
 
 [Открыть репозиторий ↗](https://github.com/Region541981/dsh-token-analytics) · [npm ↗](https://www.npmjs.com/package/dsh-token-analytics)
@@ -110,7 +110,7 @@
   <tr>
     <td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/SMETA-LEGACY%20VERSION-35C8FF?style=for-the-badge&labelColor=071321" />
+<img src="https://img.shields.io/badge/SMETA-LEGACY%20VERSION-C15F3C?style=for-the-badge&labelColor=071321" />
 
 ### 🧮 Online Smeta
 
@@ -124,13 +124,13 @@
 </td>
     <td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/SMETA-NEXT%20VERSION-35C8FF?style=for-the-badge&labelColor=071321" />
+<img src="https://img.shields.io/badge/SMETA-NEXT%20VERSION-C15F3C?style=for-the-badge&labelColor=071321" />
 
 ### 🧾 Online Smeta 2
 
 Следующая версия проекта Online Smeta. Отдельный общедоступный репозиторий.
 
-<img src="https://img.shields.io/badge/PUBLIC-REPOSITORY-35C8FF?style=flat-square&labelColor=071321" />
+<img src="https://img.shields.io/badge/PUBLIC-REPOSITORY-C15F3C?style=flat-square&labelColor=071321" />
 
 [Открыть репозиторий ↗](https://github.com/Region541981/online--smeta2)
 
