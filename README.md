@@ -42,11 +42,17 @@
 
 <img src="https://img.shields.io/badge/01-PRODUCT-C15F3C?style=for-the-badge&labelColor=071321" />
 
+<img src="./assets/screenshots/Smetax/smetax-card-reference.png" width="100%" alt="SMETAX — интерфейс платформы" />
+
 ### ◼ SMETAX
 
-**Продуктовая разработка**
+**Платформа для строительных и ремонтных компаний**
 
-Самостоятельный продукт REGION54. Развивается как отдельное направление с собственной логикой и пользовательским сценарием.
+Самостоятельный продукт REGION54: объекты, замеры, сметы, каталоги материалов и работ, документы, финансы и администрирование — в одном личном кабинете.
+
+<img src="https://img.shields.io/badge/FastAPI-18181b?style=flat-square&logo=fastapi&logoColor=009688" />
+<img src="https://img.shields.io/badge/React%2019-18181b?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/CUSTOM%20CMS-18181b?style=flat-square&labelColor=071321&color=C15F3C" />
 
 <sub>PRIVATE · REGION54</sub>
 
