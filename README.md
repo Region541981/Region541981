@@ -79,7 +79,7 @@
 <img src="https://img.shields.io/badge/Flask-18181b?style=flat-square&logo=flask&logoColor=FFFFFF" />
 <img src="https://img.shields.io/badge/Flask--CORS-18181b?style=flat-square" />
 <img src="https://img.shields.io/badge/HTML%2FCSS%2FJS%20(ES5)-18181b?style=flat-square&logo=html5&logoColor=E34F26" />
-<img src="https://img.shields.io/badge/No%20Build-18181b?style=flat-square&logo=checkmarx&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/No%20Build-18181b?style=flat-square" />
 <img src="https://img.shields.io/badge/Windows%20API-18181b?style=flat-square&logo=windows&logoColor=0078D4" />
 <img src="https://img.shields.io/badge/keyboard-18181b?style=flat-square&logo=python&logoColor=3776AB" />
 <img src="https://img.shields.io/badge/PyAutoGUI-18181b?style=flat-square&logo=python&logoColor=3776AB" />
