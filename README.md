@@ -8,13 +8,9 @@
 
 ---
 
-### 👋 Обо мне
-
 <img src="./assets/about.svg?v=2" alt="Обо мне — Region54" width="100%" />
 
 ---
-
-### 📊 GitHub activity
 
 <div align="center">
 
