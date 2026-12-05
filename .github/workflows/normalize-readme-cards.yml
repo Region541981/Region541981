@@ -1,0 +1,75 @@
+name: Normalize README project card screenshots
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/normalize-readme-cards.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  normalize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Prepare equal-size screenshots
+        run: |
+          python -m pip install --quiet Pillow
+          python <<'PY'
+          from pathlib import Path
+          from io import BytesIO
+          from urllib.request import urlopen
+          from PIL import Image
+
+          root = Path(".")
+          output = root / "assets" / "readme-cards"
+          output.mkdir(parents=True, exist_ok=True)
+
+          sources = {
+              "smetax.png": root / "assets/screenshots/Smetax/smetax-card-reference.png",
+              "touchportal-web.png": root / "assets/projects/TouchPortal-Web/screenshots/overview.png",
+              "dsh-palette-studio.png": "https://raw.githubusercontent.com/Region541981/dsh-palette-studio/main/docs/preview-top.png",
+              "dsh-token-analytics.png": "https://raw.githubusercontent.com/Region541981/dsh-token-analytics/main/docs/preview-dark.png",
+          }
+
+          for filename, source in sources.items():
+              if isinstance(source, Path):
+                  image = Image.open(source)
+              else:
+                  with urlopen(source, timeout=30) as response:
+                      image = Image.open(BytesIO(response.read()))
+              image = image.convert("RGB")
+              image.thumbnail((1600, 900), Image.Resampling.LANCZOS)
+              canvas = Image.new("RGB", (1600, 900), "#071321")
+              x = (1600 - image.width) // 2
+              y = (900 - image.height) // 2
+              canvas.paste(image, (x, y))
+              canvas.save(output / filename, "PNG", optimize=True)
+
+          readme = root / "README.md"
+          text = readme.read_text(encoding="utf-8")
+          replacements = {
+              "./assets/screenshots/Smetax/smetax-card-reference.png": "./assets/readme-cards/smetax.png",
+              "./assets/projects/TouchPortal-Web/screenshots/overview.png": "./assets/readme-cards/touchportal-web.png",
+              "https://raw.githubusercontent.com/Region541981/dsh-palette-studio/main/docs/preview-top.png": "./assets/readme-cards/dsh-palette-studio.png",
+              "https://raw.githubusercontent.com/Region541981/dsh-token-analytics/main/docs/preview-dark.png": "./assets/readme-cards/dsh-token-analytics.png",
+          }
+          for old, new in replacements.items():
+              text = text.replace(old, new)
+          readme.write_text(text, encoding="utf-8")
+          PY
+      - name: Commit normalized screenshots
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/readme-cards/
+          if ! git diff --cached --quiet; then
+            git commit -m "Normalize README project card screenshots"
+            git push
+          fi
