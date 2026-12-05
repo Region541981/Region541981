@@ -10,7 +10,7 @@
 
 ### 👋 Обо мне
 
-<img src="./assets/about.svg?v=1" alt="Обо мне — Region54" width="100%" />
+<img src="./assets/about.svg?v=2" alt="Обо мне — Region54" width="100%" />
 
 ---
 
