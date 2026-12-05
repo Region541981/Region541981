@@ -21,6 +21,10 @@ const OUTPUT = path.join(__dirname, "stats.svg");
 const TOKEN = process.env.GH_TOKEN || process.env.GITHUB_TOKEN || "";
 const USING_FALLBACK_TOKEN = !process.env.GH_TOKEN && Boolean(process.env.GITHUB_TOKEN);
 
+// === Настройки плавной неоновой подсветки рамки ===
+const NEON_SPEED = "12s";      // Скорость полного оборота ("12s" — плавно, "18s" — медленнее, "7s" — быстрее)
+const NEON_DIRECTION = "ccw";  // Направление: "ccw" — против часовой стрелки, "cw" — по часовой стрелке
+
 const PROFILE_QUERY = `
 query ProfileStats($login: String!, $after: String) {
   user(login: $login) {
@@ -305,7 +309,12 @@ async function main() {
     languages: '<path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/>'
   };
 
-  const topLanguagesText = languages.map((language) => `${language.name} ${formatPercent(language.share)}`).join(", ");
+  const topLanguagesText = languages
+    .map((language) => `${language.name} ${formatPercent(language.share)}`)
+    .join(", ");
+
+  const rotFrom = NEON_DIRECTION === "ccw" ? "360 0.5 0.5" : "0 0.5 0.5";
+  const rotTo = NEON_DIRECTION === "ccw" ? "0 0.5 0.5" : "360 0.5 0.5";
 
   const svg = `<?xml version="1.0" encoding="UTF-8"?>
 <svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="statsTitle statsDesc">
@@ -328,13 +337,25 @@ async function main() {
       <stop offset="62%" stop-color="#303036" stop-opacity="1"/>
       <stop offset="100%" stop-color="#303036" stop-opacity="1"/>
     </linearGradient>
-    <clipPath id="barClip"><rect x="${barX}" y="${barY}" width="${barW}" height="${barH}" rx="${barH / 2}"/></clipPath>
+    <linearGradient id="frameSweep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0"/>
+      <stop offset="43%" stop-color="#f97316" stop-opacity="0"/>
+      <stop offset="49%" stop-color="#fdba74" stop-opacity="0.95"/>
+      <stop offset="51%" stop-color="#fff7ed" stop-opacity="1"/>
+      <stop offset="57%" stop-color="#f97316" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="rotate"
+        from="${rotFrom}" to="${rotTo}" dur="${NEON_SPEED}" repeatCount="indefinite"/>
+    </linearGradient>
+    <clipPath id="barClip">
+      <rect x="${barX}" y="${barY}" width="${barW}" height="${barH}" rx="${barH / 2}"/>
+    </clipPath>
   </defs>
 
   <rect x="0.75" y="0.75" width="${W - 1.5}" height="${H - 1.5}" rx="15.25" fill="url(#cardBg)"/>
   <rect x="0.75" y="0.75" width="${W - 1.5}" height="${H - 1.5}" rx="15.25" fill="url(#outerGlow)"/>
   <rect x="0.75" y="0.75" width="${W - 1.5}" height="${H - 1.5}" rx="15.25" stroke="url(#frameStroke)" stroke-width="1.5"/>
-
+  <rect x="0.75" y="0.75" width="${W - 1.5}" height="${H - 1.5}" rx="15.25" stroke="url(#frameSweep)" stroke-width="2" opacity="0.95"/>
 
   <g>
     <circle cx="${PAD + 4}" cy="33" r="4" fill="#C15F3C">
@@ -376,9 +397,9 @@ async function main() {
 main().catch((err) => {
   console.error("Failed to generate stats.svg:", err.message || err);
   if (!TOKEN) {
-    console.error("Hint: set GH_TOKEN (preferred) or GITHUB_TOKEN with `repo` scope.");
+    console.error("Hint: set GH_TOKEN (preferred) or GITHUB_TOKEN with \`repo\` scope.");
   } else {
-    console.error("Hint: make sure the token has `repo` scope to include private repositories.");
+    console.error("Hint: make sure the token has \`repo\` scope to include private repositories.");
   }
   process.exit(1);
 });
