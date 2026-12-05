@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="860" height="255" viewBox="0 0 860 255" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="aboutTitle aboutDesc">
+  <title id="aboutTitle">About Region54</title>
+  <desc id="aboutDesc">Создаю цифровые продукты и инженерные решения. Открыт к сотрудничеству, нахожусь в Новосибирске. Направления: продукты, инженерия и развитие.</desc>
+  <defs>
+    <linearGradient id="aboutBg" x1="0" y1="0" x2="860" y2="255" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#09090b"/>
+      <stop offset="55%" stop-color="#0f0f11"/>
+      <stop offset="100%" stop-color="#141417"/>
+    </linearGradient>
+    <radialGradient id="aboutGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(0 0) rotate(23) scale(520 300)">
+      <stop stop-color="#38bdf8" stop-opacity=".14"/>
+      <stop offset=".55" stop-color="#fb923c" stop-opacity=".035"/>
+      <stop offset="1" stop-color="#141417" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="aboutFrame" x1="0" y1="0" x2="480" y2="150" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38bdf8"/>
+      <stop offset=".42" stop-color="#fb923c" stop-opacity=".72"/>
+      <stop offset=".78" stop-color="#303036"/>
+      <stop offset="1" stop-color="#303036"/>
+    </linearGradient>
+    <linearGradient id="tileOrange" x1="32" y1="151" x2="280" y2="151" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fb923c"/><stop offset=".32" stop-color="#fb923c" stop-opacity=".55"/><stop offset=".72" stop-color="#303036"/><stop offset="1" stop-color="#303036"/>
+    </linearGradient>
+    <linearGradient id="tileBlue" x1="296" y1="151" x2="544" y2="151" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38bdf8"/><stop offset=".32" stop-color="#38bdf8" stop-opacity=".55"/><stop offset=".72" stop-color="#303036"/><stop offset="1" stop-color="#303036"/>
+    </linearGradient>
+    <linearGradient id="tilePurple" x1="560" y1="151" x2="828" y2="151" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a78bfa"/><stop offset=".32" stop-color="#a78bfa" stop-opacity=".55"/><stop offset=".72" stop-color="#303036"/><stop offset="1" stop-color="#303036"/>
+    </linearGradient>
+  </defs>
+
+  <rect x=".75" y=".75" width="858.5" height="253.5" rx="15.25" fill="url(#aboutBg)"/>
+  <rect x=".75" y=".75" width="858.5" height="253.5" rx="15.25" fill="url(#aboutGlow)"/>
+  <rect x=".75" y=".75" width="858.5" height="253.5" rx="15.25" stroke="url(#aboutFrame)" stroke-width="1.5"/>
+
+  <circle cx="34" cy="31" r="3.5" fill="#38bdf8">
+    <animate attributeName="opacity" values="1;.35;1" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="46" y="35" fill="#38bdf8" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10" font-weight="600" letter-spacing="2">ABOUT ME</text>
+
+  <g>
+    <rect x="548" y="19" width="178" height="30" rx="8" fill="#18181b" stroke="#27272a"/>
+    <circle cx="563" cy="34" r="3" fill="#a3e635"/>
+    <circle cx="563" cy="34" r="5.5" stroke="#a3e635" stroke-opacity=".22"/>
+    <text x="574" y="38" fill="#d4d4d8" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="9" font-weight="600" letter-spacing=".35">OPEN TO COLLABORATION</text>
+
+    <rect x="734" y="19" width="102" height="30" rx="8" fill="#18181b" stroke="#27272a"/>
+    <circle cx="749" cy="34" r="3" fill="#38bdf8"/>
+    <circle cx="749" cy="34" r="5.5" stroke="#38bdf8" stroke-opacity=".22"/>
+    <text x="760" y="38" fill="#d4d4d8" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="9" font-weight="600" letter-spacing=".3">NOVOSIBIRSK</text>
+  </g>
+
+  <text x="32" y="77" fill="#fafafa" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Ubuntu,Roboto,sans-serif" font-size="20" font-weight="700" letter-spacing="-.35">Создаю цифровые продукты и инженерные решения</text>
+  <text x="32" y="101" fill="#a1a1aa" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Ubuntu,Roboto,sans-serif" font-size="12.5">Разрабатываю веб-продукты, инфраструктуру и инструменты автоматизации.</text>
+  <text x="32" y="120" fill="#a1a1aa" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Ubuntu,Roboto,sans-serif" font-size="12.5">Люблю продуманную архитектуру, аккуратные интерфейсы и решения, которые экономят время.</text>
+
+  <g>
+    <rect x="32" y="143" width="252" height="91" rx="12" fill="#18181b" stroke="url(#tileOrange)" stroke-width="1.4"/>
+    <text x="49" y="168" fill="#fb923c" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10" font-weight="700" letter-spacing="1.35">ПРОДУКТЫ</text>
+    <text x="49" y="190" fill="#d4d4d8" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Ubuntu,Roboto,sans-serif" font-size="11.5">Развиваю собственные продукты</text>
+    <text x="49" y="207" fill="#d4d4d8" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Ubuntu,Roboto,sans-serif" font-size="11.5">и инженерные проекты под брендом</text>
+    <text x="49" y="224" fill="#d4d4d8" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Ubuntu,Roboto,sans-serif" font-size="11.5" font-weight="600">REGION54.</text>
+    <g transform="translate(245 157)" fill="none" stroke="#fb923c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".95">
+      <path d="M12 1.5 22 7v11L12 23.5 2 18V7z"/><path d="m2 7 10 5.5L22 7M12 12.5v11"/>
+    </g>
+  </g>
+
+  <g>
+    <rect x="304" y="143" width="252" height="91" rx="12" fill="#18181b" stroke="url(#tileBlue)" stroke-width="1.4"/>
+    <text x="321" y="168" fill="#38bdf8" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10" font-weight="700" letter-spacing="1.35">ИНЖЕНЕРИЯ</text>
+    <text x="321" y="190" fill="#d4d4d8" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Ubuntu,Roboto,sans-serif" font-size="11.5">Прикладные веб-системы, интеграции</text>
+    <text x="321" y="207" fill="#d4d4d8" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Ubuntu,Roboto,sans-serif" font-size="11.5">и инфраструктура AI-агентов.</text>
+    <g transform="translate(517 157)" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".95">
+      <path d="m8 5-6 7 6 7M16 5l6 7-6 7M14 2l-4 20"/>
+    </g>
+  </g>
+
+  <g>
+    <rect x="576" y="143" width="252" height="91" rx="12" fill="#18181b" stroke="url(#tilePurple)" stroke-width="1.4"/>
+    <text x="593" y="168" fill="#a78bfa" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10" font-weight="700" letter-spacing="1.35">РАЗВИТИЕ</text>
+    <text x="593" y="190" fill="#d4d4d8" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Ubuntu,Roboto,sans-serif" font-size="11.5">Углубляюсь в архитектуру ПО,</text>
+    <text x="593" y="207" fill="#d4d4d8" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Ubuntu,Roboto,sans-serif" font-size="11.5">Node.js, Python и дизайн-системы.</text>
+    <g transform="translate(789 157)" fill="none" stroke="#a78bfa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".95">
+      <path d="m8 2-6 4v12l6 4M16 2l6 4v12l-6 4M14 2l-4 20"/>
+    </g>
+  </g>
+</svg>
