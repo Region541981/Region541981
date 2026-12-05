@@ -59,8 +59,6 @@
 <img src="https://img.shields.io/badge/Docker%20Compose-18181b?style=flat-square&logo=docker&logoColor=2496ED" />
 <img src="https://img.shields.io/badge/GitHub%20Pages-18181b?style=flat-square&logo=githubpages&logoColor=FFFFFF" />
 
-
-
 </td>
     <td width="50%" valign="top">
 
@@ -82,8 +80,6 @@
 <img src="https://img.shields.io/badge/PyAutoGUI-18181b?style=flat-square&logo=python&logoColor=3776AB" />
 <img src="https://img.shields.io/badge/psutil-18181b?style=flat-square&logo=python&logoColor=3776AB" />
 <img src="https://img.shields.io/badge/WinRT-18181b?style=flat-square&logo=windows&logoColor=0078D4" />
-
-
 
 </td>
   </tr>
@@ -126,7 +122,6 @@
 </td>
   </tr>
 </table>
-
 ---
 
 ### ⟡ Открытые проекты
@@ -148,8 +143,6 @@
 
 [Открыть репозиторий ↗](https://github.com/Region541981/dsh-palette-studio) · [npm ↗](https://www.npmjs.com/package/dsh-palette-studio)
 
-
-
 </td>
     <td width="50%" valign="top">
 
@@ -164,19 +157,23 @@
 
 [Открыть репозиторий ↗](https://github.com/Region541981/dsh-token-analytics) · [npm ↗](https://www.npmjs.com/package/dsh-token-analytics)
 
-
-
 </td>
   </tr>
   <tr>
     <td width="50%" valign="bottom" align="right">
 
-
+<div align="right">
+<img src="https://img.shields.io/badge/PUBLIC-9DBB58?style=flat-square&labelColor=303842" />
+<img src="https://img.shields.io/badge/REPOSITORY-303842?style=flat-square" />
+</div>
 
 </td>
     <td width="50%" valign="bottom" align="right">
 
-
+<div align="right">
+<img src="https://img.shields.io/badge/PUBLIC-9DBB58?style=flat-square&labelColor=303842" />
+<img src="https://img.shields.io/badge/REPOSITORY-303842?style=flat-square" />
+</div>
 
 </td>
   </tr>
@@ -194,11 +191,6 @@
 
 [Открыть репозиторий ↗](https://github.com/Region541981/online--smeta)
 
-<div align="right">
-<img src="https://img.shields.io/badge/PUBLIC-9DBB58?style=flat-square&labelColor=303842" />
-<img src="https://img.shields.io/badge/REPOSITORY-303842?style=flat-square" />
-</div>
-
 </td>
     <td width="50%" valign="top">
 
@@ -209,11 +201,6 @@
 Следующая версия проекта Online Smeta. Отдельный общедоступный репозиторий.
 
 [Открыть репозиторий ↗](https://github.com/Region541981/online--smeta2)
-
-<div align="right">
-<img src="https://img.shields.io/badge/PUBLIC-9DBB58?style=flat-square&labelColor=303842" />
-<img src="https://img.shields.io/badge/REPOSITORY-303842?style=flat-square" />
-</div>
 
 </td>
   </tr>
@@ -236,7 +223,6 @@
 </td>
   </tr>
 </table>
-
 ---
 
 ### 🧰 Технологии и инструменты
