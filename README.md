@@ -51,8 +51,13 @@
 Самостоятельный продукт REGION54: объекты, замеры, сметы, каталоги материалов и работ, документы, финансы и администрирование — в одном личном кабинете.
 
 <img src="https://img.shields.io/badge/FastAPI-18181b?style=flat-square&logo=fastapi&logoColor=009688" />
+<img src="https://img.shields.io/badge/SQLAlchemy-18181b?style=flat-square&logo=sqlalchemy&logoColor=D71F00" />
+<img src="https://img.shields.io/badge/SQLite-18181b?style=flat-square&logo=sqlite&logoColor=003B57" />
 <img src="https://img.shields.io/badge/React%2019-18181b?style=flat-square&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/CUSTOM%20CMS-18181b?style=flat-square&labelColor=071321&color=C15F3C" />
+<img src="https://img.shields.io/badge/Vite-18181b?style=flat-square&logo=vite&logoColor=646CFF" />
+<img src="https://img.shields.io/badge/MUI-18181b?style=flat-square&logo=mui&logoColor=007FFF" />
+<img src="https://img.shields.io/badge/Docker%20Compose-18181b?style=flat-square&logo=docker&logoColor=2496ED" />
+<img src="https://img.shields.io/badge/GitHub%20Pages-18181b?style=flat-square&logo=githubpages&logoColor=FFFFFF" />
 
 <sub>PRIVATE · REGION54</sub>
 
