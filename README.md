@@ -10,50 +10,7 @@
 
 ### 👋 Обо мне
 
-<table>
-  <tr>
-    <td width="4" bgcolor="#38BDF8"></td>
-    <td valign="top">
-
-**Создаю цифровые продукты и инженерные решения.**
-
-Разрабатываю веб-продукты, инфраструктуру и инструменты автоматизации. Люблю продуманную архитектуру, аккуратные интерфейсы и решения, которые экономят время.
-
-<div align="left">
-<img alt="Открыт к коллаборациям" src="https://img.shields.io/badge/OPEN%20TO-COLLABORATION-C15F3C?style=for-the-badge&labelColor=071321" />
-&nbsp;
-<img alt="Новосибирск, Россия" src="https://img.shields.io/badge/BASED%20IN-NOVOSIBIRSK-C15F3C?style=for-the-badge&labelColor=071321" />
-</div>
-
-</td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-
-**◈ ПРОДУКТЫ**
-
-Развиваю собственные продукты и инженерные проекты под брендом **REGION54**.
-
-</td>
-    <td width="34%" valign="top">
-
-**◈ ИНЖЕНЕРИЯ**
-
-Прикладные веб-системы, интеграции и инфраструктура AI-агентов.
-
-</td>
-    <td width="33%" valign="top">
-
-**◈ РАЗВИТИЕ**
-
-Углубляюсь в архитектуру ПО, Node.js, Python и дизайн-системы.
-
-</td>
-  </tr>
-</table>
+<img src="./assets/about.svg?v=1" alt="Обо мне — Region54" width="100%" />
 
 ---
 
