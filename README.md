@@ -59,7 +59,10 @@
 <img src="https://img.shields.io/badge/Docker%20Compose-18181b?style=flat-square&logo=docker&logoColor=2496ED" />
 <img src="https://img.shields.io/badge/GitHub%20Pages-18181b?style=flat-square&logo=githubpages&logoColor=FFFFFF" />
 
-<sub>PRIVATE · REGION54</sub>
+<div align="right">
+<img src="https://img.shields.io/badge/PRIVATE-A34D43?style=flat-square&labelColor=303842" />
+<img src="https://img.shields.io/badge/REPOSITORY-303842?style=flat-square" />
+</div>
 
 </td>
     <td width="50%" valign="top">
@@ -72,9 +75,12 @@
 
 Веб-пульт для управления компьютером с iPad, планшета или телефона. Настраиваемые кнопки запускают приложения, команды и горячие клавиши. Работает даже на старых устройствах, включая iPad 2 с iOS 9.3.5+.
 
-<img src="https://img.shields.io/badge/PRIVATE-REGION54-C15F3C?style=flat-square&labelColor=071321" />
+<strong>Стек:</strong> Python 3 + Flask/Flask-CORS + vanilla HTML/CSS/JS (ES5) без сборки; Windows API: keyboard, PyAutoGUI, psutil, WinRT.
 
-<sub>Скриншоты: [общие настройки](./assets/projects/TouchPortal-Web/screenshots/settings-general.png) · [расширенные настройки](./assets/projects/TouchPortal-Web/screenshots/settings-advanced.png)</sub>
+<div align="right">
+<img src="https://img.shields.io/badge/PRIVATE-A34D43?style=flat-square&labelColor=303842" />
+<img src="https://img.shields.io/badge/REPOSITORY-303842?style=flat-square" />
+</div>
 
 </td>
   </tr>
@@ -89,7 +95,12 @@
 
 Модульная control-plane платформа для запуска, координации и управления AI-агентами, моделями, инструментами, рабочими процессами и операционным состоянием.
 
-<sub>PRIVATE · EARLY DEVELOPMENT</sub>
+<sub>EARLY DEVELOPMENT</sub>
+
+<div align="right">
+<img src="https://img.shields.io/badge/PRIVATE-A34D43?style=flat-square&labelColor=303842" />
+<img src="https://img.shields.io/badge/REPOSITORY-303842?style=flat-square" />
+</div>
 
 </td>
   </tr>
@@ -116,6 +127,11 @@
 
 [Открыть репозиторий ↗](https://github.com/Region541981/dsh-palette-studio) · [npm ↗](https://www.npmjs.com/package/dsh-palette-studio)
 
+<div align="right">
+<img src="https://img.shields.io/badge/PUBLIC-9DBB58?style=flat-square&labelColor=303842" />
+<img src="https://img.shields.io/badge/REPOSITORY-303842?style=flat-square" />
+</div>
+
 </td>
     <td width="50%" valign="top">
 
@@ -129,6 +145,11 @@
 <img src="https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript&logoColor=F7DF1E" />
 
 [Открыть репозиторий ↗](https://github.com/Region541981/dsh-token-analytics) · [npm ↗](https://www.npmjs.com/package/dsh-token-analytics)
+
+<div align="right">
+<img src="https://img.shields.io/badge/PUBLIC-9DBB58?style=flat-square&labelColor=303842" />
+<img src="https://img.shields.io/badge/REPOSITORY-303842?style=flat-square" />
+</div>
 
 </td>
   </tr>
@@ -146,6 +167,11 @@
 
 [Открыть репозиторий ↗](https://github.com/Region541981/online--smeta)
 
+<div align="right">
+<img src="https://img.shields.io/badge/PUBLIC-9DBB58?style=flat-square&labelColor=303842" />
+<img src="https://img.shields.io/badge/REPOSITORY-303842?style=flat-square" />
+</div>
+
 </td>
     <td width="50%" valign="top">
 
@@ -155,9 +181,12 @@
 
 Следующая версия проекта Online Smeta. Отдельный общедоступный репозиторий.
 
-<img src="https://img.shields.io/badge/PUBLIC-REPOSITORY-C15F3C?style=flat-square&labelColor=071321" />
-
 [Открыть репозиторий ↗](https://github.com/Region541981/online--smeta2)
+
+<div align="right">
+<img src="https://img.shields.io/badge/PUBLIC-9DBB58?style=flat-square&labelColor=303842" />
+<img src="https://img.shields.io/badge/REPOSITORY-303842?style=flat-square" />
+</div>
 
 </td>
   </tr>
