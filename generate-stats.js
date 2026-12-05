@@ -338,12 +338,17 @@ async function main() {
       <stop offset="100%" stop-color="#303036" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="frameSweep" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f97316" stop-opacity="0"/>
-      <stop offset="43%" stop-color="#f97316" stop-opacity="0"/>
-      <stop offset="49%" stop-color="#fdba74" stop-opacity="0.95"/>
-      <stop offset="51%" stop-color="#fff7ed" stop-opacity="1"/>
-      <stop offset="57%" stop-color="#f97316" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#fb923c" stop-opacity="0"/>
+      <stop offset="32%" stop-color="#fb923c" stop-opacity="0"/>
+      <stop offset="39%" stop-color="#fb923c" stop-opacity="0.35"/>
+      <stop offset="44%" stop-color="#fbbf24" stop-opacity="0.8"/>
+      <stop offset="48%" stop-color="#a78bfa" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#fff7ed" stop-opacity="1"/>
+      <stop offset="53%" stop-color="#38bdf8" stop-opacity="0.95"/>
+      <stop offset="57%" stop-color="#a3e635" stop-opacity="0.8"/>
+      <stop offset="62%" stop-color="#a3e635" stop-opacity="0.25"/>
+      <stop offset="68%" stop-color="#a3e635" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#a3e635" stop-opacity="0"/>
       <animateTransform attributeName="gradientTransform" type="rotate"
         from="${rotFrom}" to="${rotTo}" dur="${NEON_SPEED}" repeatCount="indefinite"/>
     </linearGradient>
