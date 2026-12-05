@@ -42,7 +42,7 @@
 
 <img src="https://img.shields.io/badge/01-PRODUCT-C15F3C?style=for-the-badge&labelColor=071321" />
 
-<img src="./assets/screenshots/Smetax/smetax-card-reference.png" width="100%" alt="SMETAX — интерфейс платформы" />
+<img src="./assets/readme-cards/smetax.png" width="100%" alt="SMETAX — интерфейс платформы" />
 
 ### ◼ SMETAX
 
@@ -66,7 +66,7 @@
 
 <img src="https://img.shields.io/badge/02-PRODUCT-C15F3C?style=for-the-badge&labelColor=071321" />
 
-<img src="./assets/projects/TouchPortal-Web/screenshots/overview.png" width="100%" alt="TouchPortal-Web preview" />
+<img src="./assets/readme-cards/touchportal-web.png" width="100%" alt="TouchPortal-Web preview" />
 
 ### ◼ TouchPortal-Web
 
@@ -105,7 +105,7 @@
   <tr>
     <td width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/Region541981/dsh-palette-studio/main/docs/preview-top.png" width="100%" alt="DSH Palette Studio preview" />
+<img src="./assets/readme-cards/dsh-palette-studio.png" width="100%" alt="DSH Palette Studio preview" />
 
 ### 🎨 DSH Palette Studio
 
@@ -119,7 +119,7 @@
 </td>
     <td width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/Region541981/dsh-token-analytics/main/docs/preview-dark.png" width="100%" alt="DSH Token Analytics preview" />
+<img src="./assets/readme-cards/dsh-token-analytics.png" width="100%" alt="DSH Token Analytics preview" />
 
 ### 📊 DSH Token Analytics
 
