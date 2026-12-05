@@ -46,9 +46,9 @@
 
 ### ◼ SMETAX
 
-**Платформа для строительных и ремонтных компаний**
+**Управление строительными проектами**
 
-Самостоятельный продукт REGION54: объекты, замеры, сметы, каталоги материалов и работ, документы, финансы и администрирование — в одном личном кабинете.
+Единая платформа для объектов, замеров, смет, материалов, документов и финансов строительных и ремонтных компаний.
 
 <img src="https://img.shields.io/badge/FastAPI-18181b?style=flat-square&logo=fastapi&logoColor=009688" />
 <img src="https://img.shields.io/badge/SQLAlchemy-18181b?style=flat-square&logo=sqlalchemy&logoColor=D71F00" />
@@ -68,7 +68,9 @@
 
 ### ◼ TouchPortal-Web
 
-Веб-пульт для управления компьютером с iPad, планшета или телефона. Настраиваемые кнопки запускают приложения, команды и горячие клавиши. Работает даже на старых устройствах, включая iPad 2 с iOS 9.3.5+.
+**Удалённое управление компьютером**
+
+Веб-пульт для запуска приложений, команд и горячих клавиш с iPad, планшета или телефона. Поддерживает даже старые устройства.
 
 <img src="https://img.shields.io/badge/Python%203-18181b?style=flat-square&logo=python&logoColor=3776AB" />
 <img src="https://img.shields.io/badge/Flask-18181b?style=flat-square&logo=flask&logoColor=FFFFFF" />
@@ -106,11 +108,11 @@
 
 <img src="https://img.shields.io/badge/03-PLATFORM-C15F3C?style=for-the-badge&labelColor=071321" />
 
-### ◼ Personal AI Agent Infrastructure
+### ◼ AI Agent Infrastructure
 
 **Инфраструктура для AI-агентов**
 
-Модульная control-plane платформа для запуска, координации и управления AI-агентами, моделями, инструментами, рабочими процессами и операционным состоянием.
+Модульная платформа для запуска и координации AI-агентов, моделей, инструментов и рабочих процессов.
 
 <sub>EARLY DEVELOPMENT</sub>
 
@@ -136,7 +138,9 @@
 
 ### 🎨 DSH Palette Studio
 
-Студия оформления для **DeepSeek Harness**: готовые палитры, собственные темы, 19 UI-токенов и живой предпросмотр.
+**Редактор тем для DeepSeek Harness**
+
+Создание и настройка интерфейсных палитр с 19 UI-токенами и живым предпросмотром.
 
 <img src="https://img.shields.io/npm/v/dsh-palette-studio?style=flat-square&color=C15F3C&label=npm" />
 <img src="https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript&logoColor=F7DF1E" />
@@ -150,7 +154,9 @@
 
 ### 📊 DSH Token Analytics
 
-Аналитическая панель для DeepSeek Harness: запросы, токены, кэш, модели, провайдеры и самые затратные сессии.
+**Аналитика использования AI**
+
+Панель мониторинга запросов, токенов, кэша, моделей, провайдеров и затрат в DeepSeek Harness.
 
 <img src="https://img.shields.io/npm/v/dsh-token-analytics?style=flat-square&color=C15F3C&label=npm" />
 <img src="https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript&logoColor=F7DF1E" />
@@ -184,7 +190,9 @@
 
 ### 🧮 Online Smeta
 
-Общедоступный инструмент для расчёта и работы со строительными сметами.
+**Расчёт строительных смет**
+
+Общедоступный инструмент для расчёта и ведения строительных смет.
 
 <img src="https://img.shields.io/badge/PHP-18181b?style=flat-square&logo=php&logoColor=8892bf" />
 <img src="https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript&logoColor=F7DF1E" />
@@ -198,7 +206,9 @@
 
 ### 🧾 Online Smeta 2
 
-Следующая версия проекта Online Smeta. Отдельный общедоступный репозиторий.
+**Следующее поколение Online Smeta**
+
+Новая версия проекта в отдельном публичном репозитории.
 
 [Открыть репозиторий ↗](https://github.com/Region541981/online--smeta2)
 
