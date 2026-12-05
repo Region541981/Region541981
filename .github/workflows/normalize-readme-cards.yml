@@ -71,5 +71,6 @@ jobs:
           git add README.md assets/readme-cards/
           if ! git diff --cached --quiet; then
             git commit -m "Normalize README project card screenshots"
+            git pull --rebase origin main
             git push
           fi
