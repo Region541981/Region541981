@@ -134,6 +134,8 @@
   <tr>
     <td width="50%" valign="top">
 
+<img src="https://img.shields.io/badge/04-PRODUCT-C15F3C?style=for-the-badge&labelColor=071321" />
+
 <img src="./assets/readme-cards/dsh-palette-studio.png" width="100%" alt="DSH Palette Studio preview" />
 
 ### 🎨 DSH Palette Studio
@@ -149,6 +151,8 @@
 
 </td>
     <td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/05-PRODUCT-C15F3C?style=for-the-badge&labelColor=071321" />
 
 <img src="./assets/readme-cards/dsh-token-analytics.png" width="100%" alt="DSH Token Analytics preview" />
 
@@ -186,7 +190,8 @@
   <tr>
     <td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/SMETA-LEGACY%20VERSION-C15F3C?style=for-the-badge&labelColor=071321" />
+<img src="https://img.shields.io/badge/06-PRODUCT-C15F3C?style=for-the-badge&labelColor=071321" />
+<img src="https://img.shields.io/badge/SMETA-LEGACY%20VERSION-303842?style=flat-square&labelColor=18181b" />
 
 ### 🧮 Online Smeta
 
@@ -202,7 +207,8 @@
 </td>
     <td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/SMETA-NEXT%20VERSION-C15F3C?style=for-the-badge&labelColor=071321" />
+<img src="https://img.shields.io/badge/07-PRODUCT-C15F3C?style=for-the-badge&labelColor=071321" />
+<img src="https://img.shields.io/badge/SMETA-NEXT%20VERSION-303842?style=flat-square&labelColor=18181b" />
 
 ### 🧾 Online Smeta 2
 
