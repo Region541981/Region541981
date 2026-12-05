@@ -75,7 +75,16 @@
 
 Веб-пульт для управления компьютером с iPad, планшета или телефона. Настраиваемые кнопки запускают приложения, команды и горячие клавиши. Работает даже на старых устройствах, включая iPad 2 с iOS 9.3.5+.
 
-<strong>Стек:</strong> Python 3 + Flask/Flask-CORS + vanilla HTML/CSS/JS (ES5) без сборки; Windows API: keyboard, PyAutoGUI, psutil, WinRT.
+<img src="https://img.shields.io/badge/Python%203-18181b?style=flat-square&logo=python&logoColor=3776AB" />
+<img src="https://img.shields.io/badge/Flask-18181b?style=flat-square&logo=flask&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/Flask--CORS-18181b?style=flat-square" />
+<img src="https://img.shields.io/badge/HTML%2FCSS%2FJS%20(ES5)-18181b?style=flat-square&logo=html5&logoColor=E34F26" />
+<img src="https://img.shields.io/badge/No%20Build-18181b?style=flat-square" />
+<img src="https://img.shields.io/badge/Windows%20API-18181b?style=flat-square&logo=windows&logoColor=0078D4" />
+<img src="https://img.shields.io/badge/keyboard-18181b?style=flat-square" />
+<img src="https://img.shields.io/badge/PyAutoGUI-18181b?style=flat-square" />
+<img src="https://img.shields.io/badge/psutil-18181b?style=flat-square" />
+<img src="https://img.shields.io/badge/WinRT-18181b?style=flat-square" />
 
 <div align="right">
 <img src="https://img.shields.io/badge/PRIVATE-A34D43?style=flat-square&labelColor=303842" />
