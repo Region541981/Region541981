@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg?v=10" alt="Region54 — digital tools and automation" width="100%" />
+<img src="./assets/banner.svg?v=11" alt="Region54 — digital tools and automation" width="100%" />
 
 <img alt="Открыт к коллаборациям" src="https://img.shields.io/badge/OPEN%20TO-COLLABORATION-C15F3C?style=for-the-badge&labelColor=071321" />
 <img alt="Новосибирск, Россия" src="https://img.shields.io/badge/BASED%20IN-NOVOSIBIRSK-C15F3C?style=for-the-badge&labelColor=071321" />
