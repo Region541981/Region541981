@@ -5,7 +5,7 @@
  <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(0 0) rotate(45) scale(450 360)" gradientUnits="userSpaceOnUse"><stop stop-color="#0ea5e9" stop-opacity=".18"/><stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/></radialGradient>
  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#38bdf8"/><stop offset=".5" stop-color="#164e63" stop-opacity=".55"/><stop offset="1" stop-color="#1e293b"/></linearGradient>
  <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#38bdf8" stroke-opacity=".06" stroke-width=".7"/></pattern>
- <clipPath id="preview"><rect x="22" y="72" width="396" height="190" rx="9"/></clipPath>
+ <clipPath id="preview"><rect x="20" y="66" width="400" height="205" rx="8"/></clipPath>
 </defs>
 <rect width="440" height="540" rx="16" fill="url(#bg)"/><rect width="440" height="540" rx="16" fill="url(#glow)"/><rect width="440" height="540" rx="16" fill="url(#grid)"/>
 <rect x=".75" y=".75" width="438.5" height="538.5" rx="15.25" fill="none" stroke="#1e293b" stroke-width="1.5"/>
@@ -14,13 +14,7 @@
 <circle cx="25" cy="38" r="3" fill="#38bdf8"><animate attributeName="opacity" values=".4;1;.4" dur="4s" repeatCount="indefinite"/></circle>
 <text x="36" y="41.5" fill="#7dd3fc" font-family="'JetBrains Mono','Fira Code',monospace" font-size="10" letter-spacing="1.2">01 // PRODUCT</text>
 <rect x="330" y="25" width="86" height="25" rx="7" fill="#18181b" stroke="#334155"/><circle cx="342" cy="37.5" r="3" fill="#fb923c"/><text x="351" y="41" fill="#cbd5e1" font-family="'JetBrains Mono','Fira Code',monospace" font-size="8.5" letter-spacing=".4">PRIVATE</text>
-<rect x="21.5" y="71.5" width="397" height="191" rx="9.5" fill="#050b14" stroke="#334155"/>
-<g clip-path="url(#preview)">
- <rect x="22" y="72" width="396" height="190" fill="#050b14"/>
- <rect x="22" y="72" width="396" height="19" fill="#111c2b"/>
- <circle cx="34" cy="81.5" r="2.5" fill="#fb923c"/><circle cx="42" cy="81.5" r="2.5" fill="#38bdf8"/><circle cx="50" cy="81.5" r="2.5" fill="#a3e635"/>
- <text x="220" y="85" fill="#64748b" font-family="'JetBrains Mono',monospace" font-size="7.5" text-anchor="middle">REGION54 / PROJECT PREVIEW</text>
- <image x="22" y="91" width="396" height="171" preserveAspectRatio="xMidYMid meet" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABkAAAAOECAIAAAB2L2r1AAEAAElEQVR42uz9
+<g clip-path="url(#preview)"><image x="20" y="66" width="400" height="205" preserveAspectRatio="xMidYMid slice" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABkAAAAOECAIAAAB2L2r1AAEAAElEQVR42uz9
 Z5wdWXUuDq+1q+qEzkFq5SyNcpycMzPDMDMwGDOAScbGxtc5XNv4+jrhiLGN
 gXsBAwZskzEYAwNMjmLySBpplHOWutW5T6ja6/+hqvZee1ed062B+776sB/4
 gXb36XPqVO2wwrOehcXeReDg4ODg4ODg4ODg4ODg4ODg4HChQrhb4ODg4ODg
@@ -37058,8 +37052,7 @@ lFJKKaWUUmpH0wBLKaWUUkoppZRSSu1oGmAppZRSSimllFJKqR1NAyyllFJK
 KaWUUkoptaNpgKWUUkoppZRSSimldjQNsJRSSimllFJKKaXUjqYBllJKKaWU
 UkoppZTa0TTAUkoppZRSSimllFI7mgZYSimllFJKKaWUUmpH+/8ANq2t+iDl
 39YAAAAASUVORK5CYII=
-"/>
-</g>
+"/></g>
 <text x="24" y="302" fill="#f8fafc" font-family="'Segoe UI',Ubuntu,-apple-system,sans-serif" font-size="27" font-weight="700">SMETAX</text>
 <text x="25" y="329" fill="#7dd3fc" font-family="'Segoe UI',Ubuntu,-apple-system,sans-serif" font-size="14.5" font-weight="600">Управление строительными проектами</text>
 <text x="25" y="382" fill="#aab8ca" font-size="12.2">Платформа для объектов, замеров, смет, материалов,</text><text x="25" y="400" fill="#aab8ca" font-size="12.2">документов и финансов строительных и ремонтных</text><text x="25" y="418" fill="#aab8ca" font-size="12.2">компаний — процессы в одном рабочем пространстве.</text>
