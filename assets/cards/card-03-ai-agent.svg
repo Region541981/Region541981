@@ -24,11 +24,11 @@
 <g transform="translate(420 0)">
  <text x="0" y="34" fill="#7dd3fc" font-family="'JetBrains Mono',monospace" font-size="11" letter-spacing="1.3">03 // PLATFORM</text>
  <rect x="344" y="17" width="112" height="23" rx="6" fill="#0b1727" stroke="#365314"/><circle cx="357" cy="28.5" r="3" fill="#a3e635"/><text x="366" y="32" fill="#d9f99d" font-family="'JetBrains Mono',monospace" font-size="7.5" font-weight="700">EARLY DEVELOPMENT</text>
- <text x="0" y="72" fill="#f8fafc" font-family="'Segoe UI',Ubuntu,-apple-system,sans-serif" font-size="29" font-weight="700">AI Agent Infrastructure</text>
- <text x="0" y="98" fill="#7dd3fc" font-family="'Segoe UI',Ubuntu,-apple-system,sans-serif" font-size="16" font-weight="600">Инфраструктура для AI-агентов</text>
- <g fill="#aab8ca" font-family="'Segoe UI',Ubuntu,-apple-system,sans-serif" font-size="15"><text x="0" y="125">Модульная среда для запуска и координации AI-агентов,</text><text x="0" y="146">моделей и инструментов. Связывает исполнителей,</text><text x="0" y="167">интеграции и рабочие процессы в единую архитектуру.</text></g>
- <g font-family="'JetBrains Mono',monospace" font-size="10.5">
-  <rect x="0" y="176" width="62" height="21" rx="6" fill="#0b1727" stroke="#1e3a52"/><text x="31" y="190" fill="#bae6fd" text-anchor="middle">Python</text>
+ <text x="0" y="72" fill="#f8fafc" font-family="'Segoe UI',Ubuntu,-apple-system,sans-serif" font-size="31" font-weight="700">AI Agent Infrastructure</text>
+ <text x="0" y="98" fill="#7dd3fc" font-family="'Segoe UI',Ubuntu,-apple-system,sans-serif" font-size="17.5" font-weight="600">Инфраструктура для AI-агентов</text>
+ <g fill="#aab8ca" font-family="'Segoe UI',Ubuntu,-apple-system,sans-serif" font-size="16.5"><text x="0" y="127">Модульная среда для запуска и координации AI-агентов,</text><text x="0" y="148">моделей и инструментов. Связывает исполнителей,</text><text x="0" y="169">интеграции и рабочие процессы в единую архитектуру.</text></g>
+ <g font-family="'JetBrains Mono',monospace" font-size="11.5">
+  <rect x="0" y="185" width="62" height="21" rx="6" fill="#0b1727" stroke="#1e3a52"/><text x="31" y="200" fill="#bae6fd" text-anchor="middle">Python</text>
   <rect x="69" y="176" width="48" height="21" rx="6" fill="#0b1727" stroke="#1e3a52"/><text x="93" y="190" fill="#bae6fd" text-anchor="middle">MCP</text>
   <rect x="124" y="176" width="91" height="21" rx="6" fill="#0b1727" stroke="#1e3a52"/><text x="169.5" y="190" fill="#bae6fd" text-anchor="middle">Multi-Agent</text>
   <rect x="222" y="176" width="105" height="21" rx="6" fill="#0b1727" stroke="#1e3a52"/><text x="274.5" y="190" fill="#bae6fd" text-anchor="middle">Orchestration</text>
