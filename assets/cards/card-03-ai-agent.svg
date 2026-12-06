@@ -8,7 +8,7 @@
  <filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
 <rect width="900" height="260" rx="16" fill="url(#bg)"/><rect width="900" height="260" rx="16" fill="url(#glow)"/><rect width="900" height="260" rx="16" fill="url(#grid)"/><rect x=".75" y=".75" width="898.5" height="258.5" rx="15.25" fill="none" stroke="#1e293b" stroke-width="1.5"/><path d="M1 54V16Q1 1 16 1H148" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
-<g fill="none" stroke="#38bdf8" stroke-width="1.5" opacity=".8"><path d="M15 34V15H34M866 15H885V34M15 226V245H34M866 245H885V226"/></g>
+
 <text x="36" y="30" fill="#7dd3fc" font-family="'JetBrains Mono',monospace" font-size="9" letter-spacing="1.3">REGION54 / SYSTEM ARCHITECTURE</text>
 <path d="M390 25V235" stroke="#1e3a52" stroke-width="1"/>
 <g transform="translate(25 48)">
