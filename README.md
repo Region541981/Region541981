@@ -30,11 +30,9 @@
   <tr>
     <td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/01-PRODUCT-C15F3C?style=for-the-badge&labelColor=071321" />
+<img src="./assets/cards/card-01-smetax.svg" width="100%" alt="SMETAX — фирменная обложка проекта" />
 
-<img src="./assets/readme-cards/smetax.png" width="100%" alt="SMETAX — интерфейс платформы" />
-
-### ◼ SMETAX
+### SMETAX
 
 **Управление строительными проектами**
 
@@ -49,14 +47,17 @@
 <img src="https://img.shields.io/badge/Docker%20Compose-18181b?style=flat-square&logo=docker&logoColor=2496ED" />
 <img src="https://img.shields.io/badge/GitHub%20Pages-18181b?style=flat-square&logo=githubpages&logoColor=FFFFFF" />
 
+<div align="right">
+<img src="https://img.shields.io/badge/PRIVATE-A34D43?style=flat-square&labelColor=303842" />
+<img src="https://img.shields.io/badge/REPOSITORY-303842?style=flat-square" />
+</div>
+
 </td>
     <td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/02-PRODUCT-C15F3C?style=for-the-badge&labelColor=071321" />
+<img src="./assets/cards/card-02-touchportal.svg" width="100%" alt="TouchPortal-Web — фирменная обложка проекта" />
 
-<img src="./assets/readme-cards/touchportal-web.png" width="100%" alt="TouchPortal-Web preview" />
-
-### ◼ TouchPortal-Web
+### TouchPortal-Web
 
 **Удалённое управление компьютером**
 
@@ -73,19 +74,6 @@
 <img src="https://img.shields.io/badge/psutil-18181b?style=flat-square&logo=python&logoColor=3776AB" />
 <img src="https://img.shields.io/badge/WinRT-18181b?style=flat-square&logo=windows&logoColor=0078D4" />
 
-</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="bottom" align="right">
-
-<div align="right">
-<img src="https://img.shields.io/badge/PRIVATE-A34D43?style=flat-square&labelColor=303842" />
-<img src="https://img.shields.io/badge/REPOSITORY-303842?style=flat-square" />
-</div>
-
-</td>
-    <td width="50%" valign="bottom" align="right">
-
 <div align="right">
 <img src="https://img.shields.io/badge/PRIVATE-A34D43?style=flat-square&labelColor=303842" />
 <img src="https://img.shields.io/badge/REPOSITORY-303842?style=flat-square" />
@@ -93,12 +81,18 @@
 
 </td>
   </tr>
+</table>
+
+<table>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="middle">
 
-<img src="https://img.shields.io/badge/03-PLATFORM-C15F3C?style=for-the-badge&labelColor=071321" />
+<img src="./assets/cards/card-03-ai-agent.svg" width="100%" alt="AI Agent Infrastructure — архитектура AI-агентов" />
 
-### ◼ AI Agent Infrastructure
+</td>
+    <td width="50%" valign="middle">
+
+### AI Agent Infrastructure
 
 **Инфраструктура для AI-агентов**
 
@@ -114,6 +108,7 @@
 </td>
   </tr>
 </table>
+
 ---
 
 ### ⟡ Открытые проекты

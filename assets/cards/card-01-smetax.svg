@@ -1,24 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="440" height="240" viewBox="0 0 440 240" role="img" aria-labelledby="title desc">
-<title id="title">SMETAX — REGION54</title><desc id="desc">Dark technical project frame with a cyan grid, finder corners and embedded project preview.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="440" height="240" viewBox="0 0 440 240" role="img" aria-labelledby="t d">
+<title id="t">SMETAX — REGION54 Project Showcase</title><desc id="d">Dark navy technical project frame with cyan grid, corner markers and an embedded project screenshot.</desc>
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#09090b"/><stop offset=".58" stop-color="#071324"/><stop offset="1" stop-color="#09090b"/></linearGradient>
- <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fb923c"/><stop offset=".42" stop-color="#0ea5e9" stop-opacity=".38"/><stop offset="1" stop-color="#1e293b" stop-opacity=".15"/></linearGradient>
- <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#38bdf8" stroke-opacity=".09" stroke-width=".7"/></pattern>
- <clipPath id="screenClip"><rect x="15" y="69" width="410" height="154" rx="8"/></clipPath>
- <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3"/></filter>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#38bdf8"/><stop offset=".45" stop-color="#0ea5e9" stop-opacity=".45"/><stop offset="1" stop-color="#1e293b"/></linearGradient>
+ <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#38bdf8" stroke-opacity=".075" stroke-width=".6"/></pattern>
+ <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#111827"/><stop offset="1" stop-color="#050b14"/></linearGradient>
+ <clipPath id="screenClip"><rect x="17" y="58" width="406" height="166" rx="8"/></clipPath>
 </defs>
-<rect width="440" height="240" rx="14" fill="url(#bg)"/>
-<rect width="440" height="240" rx="14" fill="url(#grid)"/>
-<rect x=".7" y=".7" width="438.6" height="238.6" rx="13.3" fill="none" stroke="#1e293b" stroke-width="1.4"/>
-<path d="M1 31V14Q1 1 14 1H112" fill="none" stroke="url(#edge)" stroke-width="2"/>
-<path d="M15 54V43H26M414 43H425V54M15 213V225H27M413 225H425V213" fill="none" stroke="#38bdf8" stroke-opacity=".75" stroke-width="1.2"/>
-<circle cx="18" cy="21" r="2.6" fill="#fb923c"/><text x="28" y="24.5" fill="#94a3b8" font-family="monospace" font-size="9" letter-spacing="1.2">01 // PRODUCT • PRIVATE</text>
-<text x="421" y="24.5" text-anchor="end" fill="#64748b" font-family="monospace" font-size="8">REGION54 / WORKSHOP</text>
-<rect x="15" y="39" width="410" height="20" rx="5" fill="#111827" stroke="#26364a"/>
-<text x="25" y="52.5" fill="#e2e8f0" font-family="monospace" font-size="10" font-weight="700" letter-spacing="1.4">SMETAX</text>
-<rect x="15" y="69" width="410" height="154" rx="8" fill="#050b13" stroke="#26364a"/>
+<rect width="440" height="240" rx="14" fill="url(#bg)"/><rect width="440" height="240" rx="14" fill="url(#grid)"/>
+<rect x=".75" y=".75" width="438.5" height="238.5" rx="13.25" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+<path d="M1 42V14Q1 1 14 1H130" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+<g fill="none" stroke="#38bdf8" stroke-width="1.4" opacity=".8"><path d="M14 30V14H30M410 14H426V30M14 210V226H30M410 226H426V210"/></g>
+<circle cx="20" cy="27" r="3" fill="#38bdf8"><animate attributeName="opacity" values=".45;1;.45" dur="3s" repeatCount="indefinite"/></circle>
+<text x="31" y="30" fill="#7dd3fc" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9" letter-spacing="1.1">01 // PRODUCT • PRIVATE</text>
+<rect x="340" y="12" width="84" height="24" rx="6" fill="#0b1727" stroke="#164e63" stroke-opacity=".85"/>
+<text x="382" y="27.5" text-anchor="middle" fill="#bae6fd" font-family="ui-monospace,monospace" font-size="9" font-weight="700" letter-spacing=".8">SMETAX</text>
+<rect x="17" y="58" width="406" height="166" rx="8" fill="url(#screen)" stroke="#334155" stroke-width="1"/>
 <g clip-path="url(#screenClip)">
- <image x="15" y="69" width="410" height="154" preserveAspectRatio="xMidYMid slice" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABkAAAAOECAIAAAB2L2r1AAEAAElEQVR42uz9
+ <rect x="17" y="58" width="406" height="166" fill="#050b14"/>
+ <rect x="17" y="58" width="406" height="19" fill="#101b2a"/>
+ <circle cx="29" cy="67.5" r="2.4" fill="#fb923c"/><circle cx="37" cy="67.5" r="2.4" fill="#38bdf8"/><circle cx="45" cy="67.5" r="2.4" fill="#a3e635"/>
+ <text x="220" y="71" fill="#64748b" font-family="ui-monospace,monospace" font-size="7" text-anchor="middle">REGION54 // SMETAX</text>
+ <image x="68" y="78" width="304" height="146" preserveAspectRatio="xMidYMid meet" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABkAAAAOECAIAAAB2L2r1AAEAAElEQVR42uz9
 Z5wdWXUuDq+1q+qEzkFq5SyNcpycMzPDMDMwGDOAScbGxtc5XNv4+jrhiLGN
 gXsBAwZskzEYAwNMjmLySBpplHOWutW5T6ja6/+hqvZee1ed062B+776sB/4
 gXb36XPqVO2wwrOehcXeReDg4ODg4ODg4ODg4ODg4ODg4HChQrhb4ODg4ODg
@@ -37058,6 +37061,5 @@ UkoppZTa0TTAUkoppZRSSimllFI7mgZYSimllFJKKaWUUmpH+/8ANq2t+iDl
 39YAAAAASUVORK5CYII=
 "/>
 </g>
-<rect x="15" y="69" width="410" height="154" rx="8" fill="none" stroke="#38bdf8" stroke-opacity=".25"/>
-<path d="M399 69h18M417 69v18" stroke="#fb923c" stroke-width="1.2" opacity=".8"/>
+<path d="M17 232H423" stroke="url(#edge)" stroke-opacity=".45"/>
 </svg>
