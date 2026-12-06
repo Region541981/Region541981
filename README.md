@@ -27,15 +27,15 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/cards/card-01-smetax.svg?v=7" width="100%" alt="SMETAX — карточка проекта REGION54" />
+      <img src="./assets/cards/card-01-smetax.svg?v=8" width="100%" alt="SMETAX — карточка проекта REGION54" />
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/cards/card-02-touchportal.svg?v=7" width="100%" alt="TouchPortal-Web — карточка проекта REGION54" />
+      <img src="./assets/cards/card-02-touchportal.svg?v=8" width="100%" alt="TouchPortal-Web — карточка проекта REGION54" />
     </td>
   </tr>
   <tr>
     <td colspan="2">
-      <img src="./assets/cards/card-03-ai-agent.svg?v=7" width="100%" alt="AI Agent Infrastructure — карточка проекта REGION54" />
+      <img src="./assets/cards/card-03-ai-agent.svg?v=8" width="100%" alt="AI Agent Infrastructure — карточка проекта REGION54" />
     </td>
   </tr>
 </table>
