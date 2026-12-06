@@ -9,7 +9,7 @@
 </defs>
 <rect width="440" height="540" rx="16" fill="url(#bg)"/><rect width="440" height="540" rx="16" fill="url(#glow)"/><rect width="440" height="540" rx="16" fill="url(#grid)"/>
 <rect x=".75" y=".75" width="438.5" height="538.5" rx="15.25" fill="none" stroke="#1e293b" stroke-width="1.5"/>
-<path d="M1 54V16Q1 1 16 1H148" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+
 
 <circle cx="25" cy="38" r="3" fill="#38bdf8"><animate attributeName="opacity" values=".4;1;.4" dur="4s" repeatCount="indefinite"/></circle>
 <text x="36" y="41.5" fill="#7dd3fc" font-family="'JetBrains Mono','Fira Code',monospace" font-size="10" letter-spacing="1.2">01 // PRODUCT</text>
