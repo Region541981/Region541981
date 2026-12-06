@@ -24,88 +24,19 @@
 
 ### ◈ Основные проекты REGION54
 
-<sub>Флагманские направления разработки. Исходный код и внутренние материалы этих проектов не являются публичными.</sub>
-
 <table>
   <tr>
     <td width="50%" valign="top">
-
-<img src="./assets/cards/card-01-smetax.svg" width="100%" alt="SMETAX — фирменная обложка проекта" />
-
-### SMETAX
-
-**Управление строительными проектами**
-
-Единая платформа для объектов, замеров, смет, материалов, документов и финансов строительных и ремонтных компаний.
-
-<img src="https://img.shields.io/badge/FastAPI-18181b?style=flat-square&logo=fastapi&logoColor=009688" />
-<img src="https://img.shields.io/badge/SQLAlchemy-18181b?style=flat-square&logo=sqlalchemy&logoColor=D71F00" />
-<img src="https://img.shields.io/badge/SQLite-18181b?style=flat-square&logo=sqlite&logoColor=003B57" />
-<img src="https://img.shields.io/badge/React%2019-18181b?style=flat-square&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Vite-18181b?style=flat-square&logo=vite&logoColor=646CFF" />
-<img src="https://img.shields.io/badge/MUI-18181b?style=flat-square&logo=mui&logoColor=007FFF" />
-<img src="https://img.shields.io/badge/Docker%20Compose-18181b?style=flat-square&logo=docker&logoColor=2496ED" />
-<img src="https://img.shields.io/badge/GitHub%20Pages-18181b?style=flat-square&logo=githubpages&logoColor=FFFFFF" />
-
-<div align="right">
-<img src="https://img.shields.io/badge/PRIVATE-A34D43?style=flat-square&labelColor=303842" />
-<img src="https://img.shields.io/badge/REPOSITORY-303842?style=flat-square" />
-</div>
-
-</td>
+      <img src="./assets/cards/card-01-smetax.svg?v=2" width="100%" alt="SMETAX — карточка проекта REGION54" />
+    </td>
     <td width="50%" valign="top">
-
-<img src="./assets/cards/card-02-touchportal.svg" width="100%" alt="TouchPortal-Web — фирменная обложка проекта" />
-
-### TouchPortal-Web
-
-**Удалённое управление компьютером**
-
-Веб-пульт для запуска приложений, команд и горячих клавиш с iPad, планшета или телефона. Поддерживает даже старые устройства.
-
-<img src="https://img.shields.io/badge/Python%203-18181b?style=flat-square&logo=python&logoColor=3776AB" />
-<img src="https://img.shields.io/badge/Flask-18181b?style=flat-square&logo=flask&logoColor=FFFFFF" />
-<img src="https://img.shields.io/badge/Flask--CORS-18181b?style=flat-square" />
-<img src="https://img.shields.io/badge/HTML%2FCSS%2FJS%20(ES5)-18181b?style=flat-square&logo=html5&logoColor=E34F26" />
-<img src="https://img.shields.io/badge/No%20Build-18181b?style=flat-square" />
-<img src="https://img.shields.io/badge/Windows%20API-18181b?style=flat-square&logo=windows&logoColor=0078D4" />
-<img src="https://img.shields.io/badge/keyboard-18181b?style=flat-square&logo=python&logoColor=3776AB" />
-<img src="https://img.shields.io/badge/PyAutoGUI-18181b?style=flat-square&logo=python&logoColor=3776AB" />
-<img src="https://img.shields.io/badge/psutil-18181b?style=flat-square&logo=python&logoColor=3776AB" />
-<img src="https://img.shields.io/badge/WinRT-18181b?style=flat-square&logo=windows&logoColor=0078D4" />
-
-<div align="right">
-<img src="https://img.shields.io/badge/PRIVATE-A34D43?style=flat-square&labelColor=303842" />
-<img src="https://img.shields.io/badge/REPOSITORY-303842?style=flat-square" />
-</div>
-
-</td>
+      <img src="./assets/cards/card-02-touchportal.svg?v=2" width="100%" alt="TouchPortal-Web — карточка проекта REGION54" />
+    </td>
   </tr>
-</table>
-
-<table>
   <tr>
-    <td width="50%" valign="middle">
-
-<img src="./assets/cards/card-03-ai-agent.svg" width="100%" alt="AI Agent Infrastructure — архитектура AI-агентов" />
-
-</td>
-    <td width="50%" valign="middle">
-
-### AI Agent Infrastructure
-
-**Инфраструктура для AI-агентов**
-
-Модульная платформа для запуска и координации AI-агентов, моделей, инструментов и рабочих процессов.
-
-<sub>EARLY DEVELOPMENT</sub>
-
-<div align="right">
-<img src="https://img.shields.io/badge/PRIVATE-A34D43?style=flat-square&labelColor=303842" />
-<img src="https://img.shields.io/badge/REPOSITORY-303842?style=flat-square" />
-</div>
-
-</td>
+    <td colspan="2">
+      <img src="./assets/cards/card-03-ai-agent.svg?v=2" width="100%" alt="AI Agent Infrastructure — карточка проекта REGION54" />
+    </td>
   </tr>
 </table>
 
