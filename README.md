@@ -25,9 +25,9 @@
 ### ◈ Основные проекты REGION54
 
 <!-- CARDS:PRIVATE:START -->
-<p align="center"><img src="./assets/cards/card-01-smetax.svg" width="49%" />&nbsp;<img src="./assets/cards/card-02-touchportal-web.svg" width="49%" /></p>
+<p align="center"><a href="https://github.com/Region541981/Region541981"><img src="./assets/cards/card-01-smetax.svg" width="49%" alt="card-01-smetax.svg" /></a>&nbsp;<a href="https://github.com/Region541981/Region541981"><img src="./assets/cards/card-02-touchportal-web.svg" width="49%" alt="card-02-touchportal-web.svg" /></a></p>
 
-<p align="center"><img src="./assets/cards/card-03-ai-agent-infrastructure.svg" width="99%" /></p>
+<p align="center"><a href="https://github.com/Region541981/Region541981"><img src="./assets/cards/card-03-ai-agent-infrastructure.svg" width="99%" alt="card-03-ai-agent-infrastructure.svg" /></a></p>
 <!-- CARDS:PRIVATE:END -->
 
 ---
@@ -37,7 +37,9 @@
 <sub>Инструменты, эксперименты и разработки, которыми можно пользоваться, изучать и развивать вместе.</sub>
 
 <!-- CARDS:OPENSOURCE:START -->
-<p align="center">Автоматически генерируемые карточки открытых проектов.</p>
+<p align="center"><a href="https://github.com/Region541981/dsh-palette-studio"><img src="./assets/cards/card-04-dsh-palette-studio.svg" width="49%" alt="card-04-dsh-palette-studio.svg" /></a>&nbsp;<a href="https://github.com/Region541981/dsh-token-analytics"><img src="./assets/cards/card-05-dsh-token-analytics.svg" width="49%" alt="card-05-dsh-token-analytics.svg" /></a></p>
+
+<p align="center"><a href="https://github.com/Region541981/online--smeta"><img src="./assets/cards/card-06-online--smeta.svg" width="49%" alt="card-06-online--smeta.svg" /></a>&nbsp;<a href="https://github.com/Region541981/online--smeta2"><img src="./assets/cards/card-07-online--smeta2.svg" width="49%" alt="card-07-online--smeta2.svg" /></a></p>
 <!-- CARDS:OPENSOURCE:END -->
 
 ### 🧰 Технологии и инструменты
