@@ -24,9 +24,11 @@
 
 ### ◈ Основные проекты REGION54
 
-<p align="center"><img src="./assets/cards/card-01-smetax.svg" width="49%" />&nbsp;<img src="./assets/cards/card-02-touchportal.svg" width="49%" /></p>
+<!-- CARDS:PRIVATE:START -->
+<p align="center"><img src="./assets/cards/card-01-smetax.svg" width="49%" />&nbsp;<img src="./assets/cards/card-02-touchportal-web.svg" width="49%" /></p>
 
-<p align="center"><img src="./assets/cards/card-03-ai-agent.svg" width="99%" /></p>
+<p align="center"><img src="./assets/cards/card-03-ai-agent-infrastructure.svg" width="99%" /></p>
+<!-- CARDS:PRIVATE:END -->
 
 ---
 
@@ -34,116 +36,9 @@
 
 <sub>Инструменты, эксперименты и разработки, которыми можно пользоваться, изучать и развивать вместе.</sub>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/04-PRODUCT-C15F3C?style=for-the-badge&labelColor=071321" />
-
-<img src="./assets/readme-cards/dsh-palette-studio.png" width="100%" alt="DSH Palette Studio preview" />
-
-### 🎨 DSH Palette Studio
-
-**Редактор тем для DeepSeek Harness**
-
-Создание и настройка интерфейсных палитр с 19 UI-токенами и живым предпросмотром.
-
-<img src="https://img.shields.io/npm/v/dsh-palette-studio?style=flat-square&color=C15F3C&label=npm" />
-<img src="https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript&logoColor=F7DF1E" />
-
-[Открыть репозиторий ↗](https://github.com/Region541981/dsh-palette-studio) · [npm ↗](https://www.npmjs.com/package/dsh-palette-studio)
-
-</td>
-    <td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/05-PRODUCT-C15F3C?style=for-the-badge&labelColor=071321" />
-
-<img src="./assets/readme-cards/dsh-token-analytics.png" width="100%" alt="DSH Token Analytics preview" />
-
-### 📊 DSH Token Analytics
-
-**Аналитика использования AI**
-
-Панель мониторинга запросов, токенов, кэша, моделей, провайдеров и затрат в DeepSeek Harness.
-
-<img src="https://img.shields.io/npm/v/dsh-token-analytics?style=flat-square&color=C15F3C&label=npm" />
-<img src="https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript&logoColor=F7DF1E" />
-
-[Открыть репозиторий ↗](https://github.com/Region541981/dsh-token-analytics) · [npm ↗](https://www.npmjs.com/package/dsh-token-analytics)
-
-</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="bottom" align="right">
-
-<div align="right">
-<img src="https://img.shields.io/badge/PUBLIC-9DBB58?style=flat-square&labelColor=303842" />
-<img src="https://img.shields.io/badge/REPOSITORY-303842?style=flat-square" />
-</div>
-
-</td>
-    <td width="50%" valign="bottom" align="right">
-
-<div align="right">
-<img src="https://img.shields.io/badge/PUBLIC-9DBB58?style=flat-square&labelColor=303842" />
-<img src="https://img.shields.io/badge/REPOSITORY-303842?style=flat-square" />
-</div>
-
-</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/06-PRODUCT-C15F3C?style=for-the-badge&labelColor=071321" />
-<img src="https://img.shields.io/badge/SMETA-LEGACY%20VERSION-303842?style=flat-square&labelColor=18181b" />
-
-### 🧮 Online Smeta
-
-**Расчёт строительных смет**
-
-Общедоступный инструмент для расчёта и ведения строительных смет.
-
-<img src="https://img.shields.io/badge/PHP-18181b?style=flat-square&logo=php&logoColor=8892bf" />
-<img src="https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript&logoColor=F7DF1E" />
-
-[Открыть репозиторий ↗](https://github.com/Region541981/online--smeta)
-
-</td>
-    <td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/07-PRODUCT-C15F3C?style=for-the-badge&labelColor=071321" />
-<img src="https://img.shields.io/badge/SMETA-NEXT%20VERSION-303842?style=flat-square&labelColor=18181b" />
-
-### 🧾 Online Smeta 2
-
-**Следующее поколение Online Smeta**
-
-Новая версия проекта в отдельном публичном репозитории.
-
-[Открыть репозиторий ↗](https://github.com/Region541981/online--smeta2)
-
-</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="bottom" align="right">
-
-<div align="right">
-<img src="https://img.shields.io/badge/PUBLIC-9DBB58?style=flat-square&labelColor=303842" />
-<img src="https://img.shields.io/badge/REPOSITORY-303842?style=flat-square" />
-</div>
-
-</td>
-    <td width="50%" valign="bottom" align="right">
-
-<div align="right">
-<img src="https://img.shields.io/badge/PUBLIC-9DBB58?style=flat-square&labelColor=303842" />
-<img src="https://img.shields.io/badge/REPOSITORY-303842?style=flat-square" />
-</div>
-
-</td>
-  </tr>
-</table>
----
+<!-- CARDS:OPENSOURCE:START -->
+<p align="center">Автоматически генерируемые карточки открытых проектов.</p>
+<!-- CARDS:OPENSOURCE:END -->
 
 ### 🧰 Технологии и инструменты
 
