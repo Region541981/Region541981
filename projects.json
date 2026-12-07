@@ -5,7 +5,7 @@
       "slug": "smetax",
       "layout": "vertical",
       "preview": "assets/screenshots/Smetax/smetax-card-reference.png",
-      "title": "SMETAX",
+      "title": "Smetax",
       "subtitle": "Платформа управления строительными проектами",
       "description": [
         "Объекты, замеры, сметы, каталоги и документы",
@@ -13,10 +13,11 @@
         "Финансы и администрирование — в одной системе."
       ],
       "stack": [
-        "FastAPI",
+        "Python 3.10+",
+        "FastAPI 0.115+",
         "React 19",
-        "Python",
-        "CMS"
+        "Vite 7",
+        "SQLite 3"
       ]
     },
     {
