@@ -15,18 +15,20 @@ function badge(label,x,y){if(!label)return '';const w=width(label,8.5,35);return
 function placeholder(title,sub,id,x,y,w,h){const m=x+w/2;return '<g clip-path="url(#clip'+id+')"><rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="#081426"/><path d="M'+x+' '+(y+h*.72)+'L'+(x+w*.32)+' '+(y+h*.2)+'L'+(x+w*.54)+' '+(y+h*.58)+'L'+(x+w*.77)+' '+(y+h*.27)+'L'+(x+w)+' '+(y+h*.7)+'" fill="none" stroke="'+C.cyan+'" stroke-opacity=".22"/><g stroke="'+C.blue+'" stroke-opacity=".35" fill="none"><circle cx="'+m+'" cy="'+(y+h/2-8)+'" r="'+(Math.min(w,h)*.22)+'"/><circle cx="'+m+'" cy="'+(y+h/2-8)+'" r="'+(Math.min(w,h)*.14)+'"/><path d="M'+(m-65)+' '+(y+h/2-8)+'H'+(m+65)+'M'+m+' '+(y+h/2-73)+'V'+(y+h/2+57)+'"/></g><text x="'+m+'" y="'+(y+h-30)+'" fill="#e0f2fe" font-family="'+MONO+'" font-size="13" text-anchor="middle">'+esc(title.toUpperCase())+'</text><text x="'+m+'" y="'+(y+h-12)+'" fill="'+C.dim+'" font-family="'+FONT+'" font-size="10" text-anchor="middle">'+esc(sub||'REGION54 / DIGITAL WORKSHOP')+'</text></g>';}
 function image(data,mime,id,x,y,w,h){if(!data)return placeholder('REGION54','DIGITAL WORKSHOP',id,x,y,w,h);return '<g clip-path="url(#clip'+id+')"><image x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" href="data:'+mime+';base64,'+data.toString('base64')+'" preserveAspectRatio="xMidYMid slice"/></g>';}
 function pills(tags,x,y,max){
- const colors={python:'#3776ab',fastapi:'#009688',react:'#149eca',vite:'#646cff',sqlite:'#0f80cc',javascript:'#d6a800',typescript:'#3178c6',css:'#264de4',php:'#777bb4',docker:'#2496ed',html:'#e34f26'};
+ const colors={python:'#3776ab',fastapi:'#009688',react:'#149eca',vite:'#646cff',sqlite:'#0f80cc',javascript:'#d6a800',typescript:'#3178c6',css:'#264de4',php:'#777bb4',docker:'#2496ed',html:'#e34f26',flask:'#ffffff','flask-cors':'#ffffff','windows api':'#0078d4',mcp:'#8b5cf6','multi-agent':'#38bdf8',orchestration:'#0ea5e9'};
+ const marks={python:'Py',fastapi:'⚡',react:'✳',vite:'ϟ',sqlite:'▤',javascript:'JS',typescript:'TS',css:'3',php:'php',docker:'◇',html:'5',flask:'F','flask-cors:'↔','windows api':'⊞',mcp:'M','multi-agent':'AI',orchestration:'◎'};
  let cx=x,cy=y,out='';
  for(const raw of (tags||[]).slice(0,6)){
-  const tag=String(raw),m=tag.match(/^(.*?)(?:\\s+(\\d[\\w.+-]*))$/),label=m?m[1]:tag,value=m?m[2]:'';
-  const color=colors[label.toLowerCase()]||'#475569',lw=width(label,9.5, value?18:20),vw=value?width(value,9.5,16):0,tw=lw+vw;
+  const tag=String(raw),m=tag.match(/^(.*?)(?:\s+(\d[\w.+-]*))$/),label=m?m[1]:tag,value=m?m[2]:'';
+  const key=label.toLowerCase(),color=colors[key]||'#64748b',mark=marks[key]||label.slice(0,2).toUpperCase();
+  const iw=13,lw=width(label,9.2,22)+iw,vw=value?width(value,9.2,16):0,tw=lw+vw;
   if(cx+tw>x+max){cx=x;cy+=25;}
   if(cy>y+25)break;
   const h=20,ty=cy+10;
-  out+='<g><rect x="'+cx+'" y="'+cy+'" width="'+lw+'" height="'+h+'" rx="4" fill="#555"/>';
-  if(value)out+='<path d="M'+(cx+lw-4)+' '+cy+'H'+(cx+lw)+'V'+(cy+h)+'H'+(cx+lw-4)+'Z" fill="'+color+'"/><rect x="'+(cx+lw-4)+'" y="'+cy+'" width="'+(vw+4)+'" height="'+h+'" rx="4" fill="'+color+'"/>';
-  out+='<text x="'+(cx+lw/2)+'" y="'+ty+'" fill="#fff" font-family="'+FONT+'" font-size="9.5" font-weight="600" text-anchor="middle" dominant-baseline="central">'+esc(label)+'</text>';
-  if(value)out+='<text x="'+(cx+lw+vw/2)+'" y="'+ty+'" fill="#fff" font-family="'+FONT+'" font-size="9.5" font-weight="700" text-anchor="middle" dominant-baseline="central">'+esc(value)+'</text>';
+  out+='<g><rect x="'+cx+'" y="'+cy+'" width="'+lw+'" height="'+h+'" rx="4" fill="#303b4b"/>';
+  out+='<text x="'+(cx+iw/2+2)+'" y="'+ty+'" fill="'+color+'" font-family="'+FONT+'" font-size="'+(mark.length>2?6.5:8)+'" font-weight="800" text-anchor="middle" dominant-baseline="central">'+esc(mark)+'</text>';
+  out+='<text x="'+(cx+iw+(lw-iw)/2)+'" y="'+ty+'" fill="#fff" font-family="'+FONT+'" font-size="9.2" font-weight="600" text-anchor="middle" dominant-baseline="central">'+esc(label)+'</text>';
+  if(value)out+='<rect x="'+(cx+lw-3)+'" y="'+cy+'" width="'+(vw+3)+'" height="'+h+'" rx="4" fill="'+color+'"/><text x="'+(cx+lw+vw/2)+'" y="'+ty+'" fill="#fff" font-family="'+FONT+'" font-size="9.2" font-weight="700" text-anchor="middle" dominant-baseline="central">'+esc(value)+'</text>';
   out+='</g>';cx+=tw+5;
  }
  return out;
