@@ -1,13 +1,87 @@
 {
   "private": [
-    {"id":"01","slug":"smetax","layout":"vertical","statusBadge":"PRIVATE","preview":"assets/screenshots/Smetax/smetax-card-reference.png","title":"SMETAX","subtitle":"Платформа управления строительными проектами","description":["Объекты, замеры, сметы, каталоги и документы","объединены в едином рабочем пространстве.","Финансы и администрирование — в одной системе."],"stack":["FastAPI","React 19","Python","CMS"]},
-    {"id":"02","slug":"touchportal-web","layout":"vertical","statusBadge":"PRIVATE","preview":"assets/projects/TouchPortal-Web/screenshots/overview.png","title":"TouchPortal-Web","subtitle":"Удалённое управление компьютером","description":["Веб-интерфейс для управления компьютером","и системными функциями через локальный сервер.","Настройки и действия доступны из браузера."],"stack":["Python 3","Flask","Flask-CORS","JavaScript","Windows API"]},
-    {"id":"03","slug":"ai-agent-infrastructure","layout":"wide","statusBadge":"EARLY DEVELOPMENT","preview":null,"title":"AI Agent Infrastructure","subtitle":"Инфраструктура для AI-агентов","description":["Модульная среда для запуска и координации AI-агентов,","моделей и инструментов. Связывает исполнителей,","интеграции и рабочие процессы в единую архитектуру."],"stack":["Python","MCP","Multi-Agent","Orchestration"]}
+    {
+      "id": "01",
+      "slug": "smetax",
+      "layout": "vertical",
+      "preview": "assets/screenshots/Smetax/smetax-card-reference.png",
+      "title": "SMETAX",
+      "subtitle": "Платформа управления строительными проектами",
+      "description": [
+        "Объекты, замеры, сметы, каталоги и документы",
+        "объединены в едином рабочем пространстве.",
+        "Финансы и администрирование — в одной системе."
+      ],
+      "stack": [
+        "FastAPI",
+        "React 19",
+        "Python",
+        "CMS"
+      ]
+    },
+    {
+      "id": "02",
+      "slug": "touchportal-web",
+      "layout": "vertical",
+      "preview": "assets/projects/TouchPortal-Web/screenshots/overview.png",
+      "title": "TouchPortal-Web",
+      "subtitle": "Удалённое управление компьютером",
+      "description": [
+        "Веб-интерфейс для управления компьютером",
+        "и системными функциями через локальный сервер.",
+        "Настройки и действия доступны из браузера."
+      ],
+      "stack": [
+        "Python 3",
+        "Flask",
+        "Flask-CORS",
+        "JavaScript",
+        "Windows API"
+      ]
+    },
+    {
+      "id": "03",
+      "slug": "ai-agent-infrastructure",
+      "layout": "wide",
+      "statusBadge": "EARLY DEVELOPMENT",
+      "preview": null,
+      "title": "AI Agent Infrastructure",
+      "subtitle": "Инфраструктура для AI-агентов",
+      "description": [
+        "Модульная среда для запуска и координации AI-агентов,",
+        "моделей и инструментов. Связывает исполнителей,",
+        "интеграции и рабочие процессы в единую архитектуру."
+      ],
+      "stack": [
+        "Python",
+        "MCP",
+        "Multi-Agent",
+        "Orchestration"
+      ]
+    }
   ],
   "opensource": [
-    {"id":"04","repo":"Region541981/dsh-palette-studio","layout":"vertical"},
-    {"id":"05","repo":"Region541981/dsh-token-analytics","layout":"vertical"},
-    {"id":"06","repo":"Region541981/online--smeta","layout":"vertical","subtitle":"Расчёт строительных смет"},
-    {"id":"07","repo":"Region541981/online--smeta2","layout":"vertical","subtitle":"Следующее поколение Online Smeta"}
+    {
+      "id": "04",
+      "repo": "Region541981/dsh-palette-studio",
+      "layout": "vertical"
+    },
+    {
+      "id": "05",
+      "repo": "Region541981/dsh-token-analytics",
+      "layout": "vertical"
+    },
+    {
+      "id": "06",
+      "repo": "Region541981/online--smeta",
+      "layout": "vertical",
+      "subtitle": "Расчёт строительных смет"
+    },
+    {
+      "id": "07",
+      "repo": "Region541981/online--smeta2",
+      "layout": "vertical",
+      "subtitle": "Следующее поколение Online Smeta"
+    }
   ]
 }
